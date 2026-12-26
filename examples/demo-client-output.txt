@@ -1,0 +1,53 @@
+== Part 1: initialize handshake, protocol 2025-11-25 ==
+initialize
+    protocolVersion: 2025-11-25
+    serverInfo: 360dialog-docs-mcp 0.1.0
+    capabilities: {"tools": {}}
+tools/list
+    search_docs: required ["query"]
+    get_doc: required []
+    validate_template: required ["template"]
+tools/call search_docs {"query": "template rejection parameters", "limit": 3}
+    132 match(es) in 369 sections of 45 pages, index built 2026-12-26
+    - [13.015] Templates > Template Rejection
+      https://docs.360dialog.com/docs/resources/templates#template-rejection
+    - [6.895] Templates > Appeal Template Rejections
+      https://docs.360dialog.com/docs/hub/template-management-ui#appeal-template-rejections
+    - [6.88] Template Analytics > Template Analytics Parameters
+      https://docs.360dialog.com/docs/resources/templates/template-analytics#template-analytics-parameters-1
+tools/call get_doc {"id": "resources/templates#template-rejection"}
+    heading: Template Rejection
+    url: https://docs.360dialog.com/docs/resources/templates#template-rejection
+    excerpt: Submissions are commonly rejected for the following reasons, so make sure you avoid these mistakes. Parameter Formatting. Avoid starting or ending a template with parameters. Avoid having 2 parameters next to each…
+    keywords: identifiers, length, threatening, variable, content, sensitive, contains, duplicate
+tools/call validate_template (a draft with mistakes, name 'Order-Ready')
+    valid: false, 6 error(s), 0 warning(s)
+    - name.charset at name: Name 'Order-Ready' must have lowercase alphanumeric characters and underscores only.
+      source: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview (Names)
+    - language.supported at language: Language 'en-US' is not in Meta's supported languages table. Codes are case-sensitive, for example en_US.
+      source: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/supported-languages (Supported Languages)
+    - param.positional_sequence at components[1].text: Positional parameters must appear in order. Found: {{1}}, {{3}}, {{2}}.
+      source: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview (Positional parameters)
+    - param.dangling at components[1].text: The body text starts or ends with a parameter.
+      source: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-review (Parameter formatting)
+    - param.examples at components[1].example.body_text: The text has 3 parameter(s), but the payload has 0 example value(s).
+      source: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview (Parameter formats)
+    - header.text_length at components[0].text: The header text has 62 characters. The maximum is 60.
+      source: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components (Text header)
+tools/call get_doc {} (bad input)
+    isError: true, text: Invalid arguments for tool get_doc: give exactly one of id or url
+server exit code after stdin closes: 0
+
+== Part 2: no handshake, protocol 2026-07-28 ==
+server/discover
+    supportedVersions: 2026-07-28, 2025-11-25, 2025-06-18, 2025-03-26, 2024-11-05
+    resultType: complete, ttlMs: 3600000, cacheScope: public
+tools/call validate_template (the corrected draft, name 'order_ready')
+    resultType: complete
+    valid: true, 0 error(s), 0 warning(s)
+tools/list with protocol version 1900-01-01
+    error -32022: Unsupported protocol version
+    supported: 2026-07-28, 2025-11-25, 2025-06-18, 2025-03-26, 2024-11-05
+tools/call send_message (no such tool)
+    error -32602: Unknown tool: send_message
+server exit code after stdin closes: 0

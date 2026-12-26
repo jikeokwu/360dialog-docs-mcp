@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "360dialog-docs": {
+      "command": "python3",
+      "args": ["/absolute/path/to/360dialog-docs-mcp/server.py"]
+    }
+  }
+}

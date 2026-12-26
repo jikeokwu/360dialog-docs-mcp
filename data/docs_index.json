@@ -1,0 +1,2988 @@
+{
+ "source": "https://docs.360dialog.com/docs",
+ "built_at": "2026-12-26",
+ "note": "Unofficial index. Each entry is a link, a short excerpt and keywords. The full text is on docs.360dialog.com.",
+ "pages": [
+  {
+   "url": "https://docs.360dialog.com/docs/get-started/overview",
+   "title": "Overview",
+   "description": "Welcome to the 360dialog Documentation Hub, a central resource for everything related to the WhatsApp Business API.",
+   "sections": [
+    {
+     "id": "get-started/overview",
+     "heading": "Overview",
+     "url": "https://docs.360dialog.com/docs/get-started/overview",
+     "excerpt": "Welcome to the 360dialog Documentation Hub, a central resource for everything related to the WhatsApp Business API. This documentation is designed for developers, solution architects, support agents who work with the…",
+     "keywords": ["optimise", "explore", "ease", "integrate", "guides", "workflows", "platform", "messaging"]
+    },
+    {
+     "id": "get-started/overview#get-started",
+     "heading": "Get started",
+     "url": "https://docs.360dialog.com/docs/get-started/overview#get-started",
+     "excerpt": "Kick off your WhatsApp Business API journey with quick access to the most essential guides and tools. Cover image Sandbox API Get free & immediate access to our Sandbox environment for WhatsApp. Sandbox API Send first…",
+     "keywords": ["support", "human", "oba", "verify", "official", "authentic", "notable", "verification"],
+     "codes": ["365"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/get-started/about",
+   "title": "About",
+   "description": "This page describes the WhatsApp Business Platform and where 360dialog fits into the WhatsApp ecosystem.",
+   "sections": [
+    {
+     "id": "get-started/about",
+     "heading": "About",
+     "url": "https://docs.360dialog.com/docs/get-started/about",
+     "excerpt": "This page describes the WhatsApp Business Platform and where 360dialog fits into the WhatsApp ecosystem.",
+     "keywords": []
+    },
+    {
+     "id": "get-started/about#whatsapp-solutions",
+     "heading": "WhatsApp Solutions",
+     "url": "https://docs.360dialog.com/docs/get-started/about#whatsapp-solutions",
+     "excerpt": "WhatsApp offers two dedicated Business Solutions, in addition to the standard WhatsApp Messenger app. Cover image WhatsApp Messenger This is the regular WhatsApp app (also sometimes referred to as the WhatsApp Consumer…",
+     "keywords": ["small", "smb", "medium", "designed", "businesses", "platform", "solution", "joining"]
+    },
+    {
+     "id": "get-started/about#whatsapp-business-platform",
+     "heading": "WhatsApp Business Platform",
+     "url": "https://docs.360dialog.com/docs/get-started/about#whatsapp-business-platform",
+     "excerpt": "The WhatsApp Business Platform enables businesses to communicate with customers at scale. 360dialog is an official WhatsApp Business Solutions Provider (BSP) and Premier Meta Partner. A WhatsApp BSP is an official…",
+     "keywords": ["bsps", "tech", "providers", "solution", "provide", "authorised", "differ", "extending"]
+    },
+    {
+     "id": "get-started/about#core-apis-capabilities",
+     "heading": "Core APIs & capabilities",
+     "url": "https://docs.360dialog.com/docs/get-started/about#core-apis-capabilities",
+     "excerpt": "WhatsApp Cloud API. WhatsApp Cloud API enables businesses to programmatically message and call on WhatsApp. Businesses can use Cloud API to send users a variety of messages, from simple text messages to rich media and…",
+     "keywords": ["marketing", "hub", "manage", "creative", "partner", "access", "optimizations", "dialog"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/get-started/sandbox",
+   "title": "Sandbox",
+   "description": "Learn how to get started with 360Dialog Sandbox API.",
+   "sections": [
+    {
+     "id": "get-started/sandbox",
+     "heading": "Sandbox",
+     "url": "https://docs.360dialog.com/docs/get-started/sandbox",
+     "excerpt": "Learn how to get started with 360Dialog Sandbox API. We provide a developer-friendly test environment for anyone who wants to explore the usage of our WhatsApp API. You can test sending messages and templates in the…",
+     "keywords": ["recipient", "fixed", "base", "scoped", "path", "own", "account", "want"]
+    },
+    {
+     "id": "get-started/sandbox#what-you-can-do-with-the-sandbox",
+     "heading": "What you can do with the sandbox",
+     "url": "https://docs.360dialog.com/docs/get-started/sandbox#what-you-can-do-with-the-sandbox",
+     "excerpt": "You can use the sandbox API key to send freeform messages and templates to your own phone number (or your own business-scoped user ID if your phone number was not shared). A maximum of 25 messages can be sent with the…",
+     "keywords": ["recipient", "acts", "fail", "landline", "towards", "limit", "itself", "reaches"],
+     "codes": ["429"]
+    },
+    {
+     "id": "get-started/sandbox#what-you-can-t-do-with-the-sandbox",
+     "heading": "What you can't do with the sandbox",
+     "url": "https://docs.360dialog.com/docs/get-started/sandbox#what-you-can-t-do-with-the-sandbox",
+     "excerpt": "The Sandbox is a test environment only. Messages and templates can be sent only to your own phone number, or to your own business-scoped user ID if your phone number was not shared. You can send only predefined…",
+     "keywords": ["media", "apis", "first_welcome_messsage", "interactive_template_sandbox", "inventory", "retrieving", "uploading", "disclaimer"]
+    },
+    {
+     "id": "get-started/sandbox#get-an-api-key",
+     "heading": "Get an API Key",
+     "url": "https://docs.360dialog.com/docs/get-started/sandbox#get-an-api-key",
+     "excerpt": "You can get an API key by sending a message on WhatsApp to phone number +551146733492 with the content START (START must be in all UPPERCASE). You can quickly send the message by: Clicking this link: Or scanning this QR…",
+     "keywords": ["containing", "making", "later", "needs", "requests", "response", "code", "receive"]
+    },
+    {
+     "id": "get-started/sandbox#replace-a-leaked-api-key",
+     "heading": "Replace a leaked API key",
+     "url": "https://docs.360dialog.com/docs/get-started/sandbox#replace-a-leaked-api-key",
+     "excerpt": "If your sandbox API key leaks, send NEW KEY to the sandbox number from the same WhatsApp number. You get a new key by WhatsApp right away, and the old key stops working at once. Your remaining messages and your webhook…",
+     "keywords": ["sooner", "yours", "stay", "tells", "ask", "configs", "every", "again"]
+    },
+    {
+     "id": "get-started/sandbox#how-often-start-answers",
+     "heading": "How often START answers",
+     "url": "https://docs.360dialog.com/docs/get-started/sandbox#how-often-start-answers",
+     "excerpt": "START texts you your current API key. It answers twice per number in 7 days. After that, you get one message telling you when START works again; your key keeps working in the meantime.",
+     "keywords": []
+    },
+    {
+     "id": "get-started/sandbox#if-your-phone-number-is-not-shared",
+     "heading": "If your phone number is not shared",
+     "url": "https://docs.360dialog.com/docs/get-started/sandbox#if-your-phone-number-is-not-shared",
+     "excerpt": "If your phone number is not shared when sending the START message, WhatsApp will trigger a contact-request message template (request_contact_info_en) on your device prompting you to share your contact info. If your…",
+     "keywords": ["scoped", "bsuid", "user", "instead", "field", "recipient", "business", "assigns"]
+    },
+    {
+     "id": "get-started/sandbox#set-the-sandbox-webhook-url",
+     "heading": "Set the Sandbox Webhook URL",
+     "url": "https://docs.360dialog.com/docs/get-started/sandbox#set-the-sandbox-webhook-url",
+     "endpoint": "POST https://waba-sandbox.360dialog.io/v1/configs/webhook",
+     "excerpt": "POST https://waba-sandbox.360dialog.io/v1/configs/webhook Setting a webhook URL is necessary for receiving messages (and message status updates). Any message you send to +551146733492 will be forwarded to the webhook…",
+     "keywords": ["ngrok", "requestbin", "temporary", "site", "key", "external", "d360", "picking"],
+     "codes": ["400"]
+    },
+    {
+     "id": "get-started/sandbox#send-a-message-to-the-sandbox",
+     "heading": "Send a Message to the Sandbox",
+     "url": "https://docs.360dialog.com/docs/get-started/sandbox#send-a-message-to-the-sandbox",
+     "excerpt": "Send a message to the number +551146733492 again. You will receive an Inbound Message event on your webhook. This webhook event contains the phone number that sent the message, along with the message's contents. An…",
+     "keywords": ["receiving", "recipient", "seen", "outbound", "updates", "read", "messages", "delivered"]
+    },
+    {
+     "id": "get-started/sandbox#message-status-event",
+     "heading": "Message Status Event",
+     "url": "https://docs.360dialog.com/docs/get-started/sandbox#message-status-event",
+     "excerpt": "If your phone number is not shared, webhook events identify you by your business-scoped user ID instead of your phone number: Inbound messages carry from_user_id (and contacts[].user_id) instead of from / wa_id. Status…",
+     "keywords": ["recipient_user_id", "recipient_id"]
+    },
+    {
+     "id": "get-started/sandbox#respond-using-the-sandbox-api",
+     "heading": "Respond using the Sandbox API",
+     "url": "https://docs.360dialog.com/docs/get-started/sandbox#respond-using-the-sandbox-api",
+     "endpoint": "POST https://waba-sandbox.360dialog.io/v1/messages",
+     "excerpt": "Send response message POST https://waba-sandbox.360dialog.io/v1/messages You can send a response message (or a message template) to the phone WhatsApp number with the above request URL and the body parameters as…",
+     "keywords": ["tied", "key", "recipient", "string", "exactly", "later", "try", "contains"],
+     "codes": ["201", "401", "403", "429", "502", "504"]
+    },
+    {
+     "id": "get-started/sandbox#send-a-template-message-optional",
+     "heading": "Send a Template Message (optional)",
+     "url": "https://docs.360dialog.com/docs/get-started/sandbox#send-a-template-message-optional",
+     "endpoint": "POST https://waba-sandbox.360dialog.io/v1/messages",
+     "excerpt": "POST https://waba-sandbox.360dialog.io/v1/messages There are 3 templates available to test in the sandbox. There is no possibility to add or edit templates; you must use one of the predefined templates listed below.\\ \\…",
+     "keywords": ["personalization", "first_welcome_messsage", "disclaimer", "scoped", "example", "request", "payload", "json"],
+     "codes": ["201"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/get-started/mcp",
+   "title": "360Dialog MCP",
+   "description": "Learn how to manage your 360Dialog account using an AI agent.",
+   "sections": [
+    {
+     "id": "get-started/mcp",
+     "heading": "360Dialog MCP",
+     "url": "https://docs.360dialog.com/docs/get-started/mcp",
+     "excerpt": "Learn how to manage your 360Dialog account using an AI agent. Connect your AI agent to 360Dialog's Model Context Protocol (MCP) server and manage WhatsApp infrastructure with ease.",
+     "keywords": []
+    },
+    {
+     "id": "get-started/mcp#introduction",
+     "heading": "Introduction",
+     "url": "https://docs.360dialog.com/docs/get-started/mcp#introduction",
+     "excerpt": "360Dialog MCP is a hosted server that gives AI agents secure, fine-grained access to your 360Dialog account: It is designed to work with popular AI assistants like Claude, Claude Code, Cursor, Codex, VS Code, and more.",
+     "keywords": []
+    },
+    {
+     "id": "get-started/mcp#benefits",
+     "heading": "Benefits",
+     "url": "https://docs.360dialog.com/docs/get-started/mcp#benefits",
+     "excerpt": "Ease of access — Effortlessly manage assets using natural language. Faster troubleshooting — See a number's status, quality rating, messaging limit, verification and policy violations in one answer. AI-powered flows —…",
+     "keywords": ["previews", "json", "charts", "offload", "fine", "grained", "manual", "scopes"]
+    },
+    {
+     "id": "get-started/mcp#capabilities",
+     "heading": "Capabilities",
+     "url": "https://docs.360dialog.com/docs/get-started/mcp#capabilities",
+     "excerpt": "Sign up and onboard numbers — Get a sign-up link, check whether a number is eligible, connect it and track it until it's live. Manage your company details — View and update the company details on your 360Dialog account.…",
+     "keywords": ["move", "keys", "test", "unblock", "partner", "block", "invoices", "profiles"]
+    },
+    {
+     "id": "get-started/mcp#connect-to-mcp",
+     "heading": "Connect to MCP",
+     "url": "https://docs.360dialog.com/docs/get-started/mcp#connect-to-mcp",
+     "excerpt": "360Dialog MCP is a streamable HTTP server. Any AI tool that has an MCP client, supports the streamable HTTP protocol, and remote MCP servers can connect to it by adding the server's URL: Claude Code users can run this…",
+     "keywords": ["command", "effect", "restart", "afterwards", "codex", "take", "changes"]
+    },
+    {
+     "id": "get-started/mcp#start-authentication",
+     "heading": "Start Authentication",
+     "url": "https://docs.360dialog.com/docs/get-started/mcp#start-authentication",
+     "excerpt": "After adding the MCP server and restarting your MCP client, you will either: Be taken to the 360Dialog MCP consent page, or. Be asked by your AI tool to authenticate with the MCP server. Some tools work without logging…",
+     "keywords": ["command", "log", "list", "select", "skills", "codex", "claude", "search"]
+    },
+    {
+     "id": "get-started/mcp#authorize-scopes",
+     "heading": "Authorize Scopes",
+     "url": "https://docs.360dialog.com/docs/get-started/mcp#authorize-scopes",
+     "excerpt": "Before the log in screen, you will be asked to review the access request and pick scopes you want to grant. Inspect the redirect URL and ensure it is a link you trust. If it is an untrusted link (e.g. unknown…",
+     "keywords": ["agent", "corresponding", "decline", "denying", "deselecting", "hide", "set_display_name", "write"]
+    },
+    {
+     "id": "get-started/mcp#log-in",
+     "heading": "Log In",
+     "url": "https://docs.360dialog.com/docs/get-started/mcp#log-in",
+     "excerpt": "Log into your account via email and password, or with Google, Facebook, or Microsoft: If you have access to multiple accounts under the same login, you may be prompted to select an organization. Select the organization…",
+     "keywords": ["continue", "manage"]
+    },
+    {
+     "id": "get-started/mcp#test-the-mcp",
+     "heading": "Test the MCP",
+     "url": "https://docs.360dialog.com/docs/get-started/mcp#test-the-mcp",
+     "excerpt": "Use this example prompt in Claude, Cursor, or your own agent once the server is connected to ensure the connection works: Typical tool flow will be: get_self — Get identity and account context. list_channels — Discover…",
+     "keywords": ["get_webhook", "reconnect", "integrating", "agents", "live", "management", "attempt", "configuration"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/get-started/pricing",
+   "title": "Pricing",
+   "description": "This page describes pricing on the WhatsApp Business Platform through 360dialog.",
+   "sections": [
+    {
+     "id": "get-started/pricing",
+     "heading": "Pricing",
+     "url": "https://docs.360dialog.com/docs/get-started/pricing",
+     "excerpt": "This page describes pricing on the WhatsApp Business Platform through 360dialog. Each WhatsApp Business channel requires an active subscription to operate, and generates two categories of cost: 360dialog Monthly…",
+     "keywords": ["fees", "costs", "invoiced", "fee", "hosting", "license", "ons", "separately"]
+    },
+    {
+     "id": "get-started/pricing#monthly-subscription-license-fee",
+     "heading": "Monthly Subscription License Fee",
+     "url": "https://docs.360dialog.com/docs/get-started/pricing#monthly-subscription-license-fee",
+     "excerpt": "Tier Description Monthly (EUR) Monthly (USD) Regular Channel Tier Standard Subscription 49 EUR 59 USD Premium Channel Tier Enhanced Features and Support 99 EUR 119 USD Scale Premium plus up to 1,000 messages per second…",
+     "keywords": ["subscriptions", "stays", "billable", "cancelled", "activation", "renew", "month", "manually"],
+     "codes": ["500", "600"]
+    },
+    {
+     "id": "get-started/pricing#prepaid-subscriptions",
+     "heading": "Prepaid Subscriptions",
+     "url": "https://docs.360dialog.com/docs/get-started/pricing#prepaid-subscriptions",
+     "excerpt": "Regular and Premium subscriptions are also available with prepaid 6-month and 12-month terms. Prepaid subscriptions are available exclusively to Direct-Paid clients. The full subscription price is paid upfront per phone…",
+     "keywords": ["months", "term", "duration", "current", "activating", "issued", "pro", "rata"],
+     "codes": ["264", "318", "490", "564", "590", "678"]
+    },
+    {
+     "id": "get-started/pricing#whatsapp-messaging-and-call-fees",
+     "heading": "WhatsApp Messaging and Call Fees",
+     "url": "https://docs.360dialog.com/docs/get-started/pricing#whatsapp-messaging-and-call-fees",
+     "excerpt": "Usage-based costs are set by official Meta rate cards. 360dialog supports WhatsApp message pricing in EUR, USD, and INR.",
+     "keywords": []
+    },
+    {
+     "id": "get-started/pricing#official-meta-rate-cards",
+     "heading": "Official Meta Rate Cards",
+     "url": "https://docs.360dialog.com/docs/get-started/pricing#official-meta-rate-cards",
+     "excerpt": "Official Meta Messaging Rate Cards and Volume Tiers Meta Volume-Based Pricing Rate Cards for Voice Official Meta Rate Card Updates",
+     "keywords": []
+    },
+    {
+     "id": "get-started/pricing#billable-messaging-templates",
+     "heading": "Billable Messaging (Templates)",
+     "url": "https://docs.360dialog.com/docs/get-started/pricing#billable-messaging-templates",
+     "excerpt": "Templates fall into three categories: Marketing, Utility, and Authentication. Rates are set by Meta based on category, market, and, for Utility and Authentication, monthly volume tier. Every category is billed unless…",
+     "keywords": ["standard", "surcharge", "adds", "dedicated", "point", "entry", "free", "rate"]
+    },
+    {
+     "id": "get-started/pricing#service-messages",
+     "heading": "Service Messages",
+     "url": "https://docs.360dialog.com/docs/get-started/pricing#service-messages",
+     "excerpt": "Service messages are non-template messages, such as text, images, or documents, sent by a business in response to a customer within an open customer service window. Also known as free-form messages, they are billed on a…",
+     "keywords": ["rates", "basis", "calendar", "charge", "consumption", "discounts", "flat", "exceptions"]
+    },
+    {
+     "id": "get-started/pricing#whatsapp-voice-call-pricing",
+     "heading": "WhatsApp Voice Call Pricing",
+     "url": "https://docs.360dialog.com/docs/get-started/pricing#whatsapp-voice-call-pricing",
+     "excerpt": "Voice call pricing is set by Meta and published in the official Volume-Based Pricing rate cards. Rates depend on call direction, recipient country code, and call duration in minutes. See Free vs Billed Messaging for…",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/hub/getting-started",
+   "title": "Getting Started",
+   "description": "This page describes the available integration methods to start sending and receiving messages.",
+   "sections": [
+    {
+     "id": "hub/getting-started",
+     "heading": "Getting Started",
+     "url": "https://docs.360dialog.com/docs/hub/getting-started",
+     "excerpt": "This page describes the available integration methods to start sending and receiving messages. Selecting the right integration path depends on technical resources, team requirements, and the desired level of automation.…",
+     "keywords": ["five", "builders", "workflow", "inbox", "categories", "primary", "direct", "mcp"]
+    },
+    {
+     "id": "hub/getting-started#direct-api-access",
+     "heading": "Direct API Access",
+     "url": "https://docs.360dialog.com/docs/hub/getting-started#direct-api-access",
+     "excerpt": "In this section, you can send the first message to confirm everything works. How to send the first message. Generate the API Key. Set up your webhook URL. Send a message. This will open the conversation window, so in…",
+     "keywords": ["step", "form", "free", "next", "whatsapp"]
+    },
+    {
+     "id": "hub/getting-started#workflow-builders",
+     "heading": "Workflow Builders",
+     "url": "https://docs.360dialog.com/docs/hub/getting-started#workflow-builders",
+     "excerpt": "Workflow builders allow automated triggers and conversational flows to be established with popular third-party services. The 360dialog Hub integrates with the following workflow automation tools: Zapier (Automate…",
+     "keywords": ["branch", "connecting", "repetitive", "thousands", "visual", "applications", "complex", "design"]
+    },
+    {
+     "id": "hub/getting-started#how-to-connect-zapier",
+     "heading": "How to connect Zapier",
+     "url": "https://docs.360dialog.com/docs/hub/getting-started#how-to-connect-zapier",
+     "excerpt": "Connect Zapier to send and receive WhatsApp messages by following these steps: Create the API Key. Open Zapier. You can use our pre-built template and authenticate with your API Key. Initiate a conversation. Send a…",
+     "keywords": ["catch", "hour", "reply", "window", "automatically", "phone", "message"]
+    },
+    {
+     "id": "hub/getting-started#how-to-connect-make",
+     "heading": "How to connect Make",
+     "url": "https://docs.360dialog.com/docs/hub/getting-started#how-to-connect-make",
+     "excerpt": "Connect Make to send and receive WhatsApp messages by following these steps: Create the API Key. Open Make and use our pre-built scenario. Authenticate with your API Key. Initiate a conversation. Send a message from…",
+     "keywords": ["catch", "hour", "reply", "window", "automatically", "phone"]
+    },
+    {
+     "id": "hub/getting-started#how-to-connect-n8n",
+     "heading": "How to connect n8n",
+     "url": "https://docs.360dialog.com/docs/hub/getting-started#how-to-connect-n8n",
+     "excerpt": "Connect n8n to send and receive WhatsApp messages by following these steps: Create the API Key. Set up the 360Dialog community node by following the video. Initiate a conversation. Send a message from your phone to open…",
+     "keywords": ["catch", "hour", "reply", "window", "automatically"]
+    },
+    {
+     "id": "hub/getting-started#inbox",
+     "heading": "Inbox",
+     "url": "https://docs.360dialog.com/docs/hub/getting-started#inbox",
+     "excerpt": "The shared inbox provides teams with a centralized interface to view, assign, and respond to WhatsApp conversations collaboratively. Alternatively, developers can utilize the Inbox API to programmatically integrate…",
+     "keywords": ["getchat", "extra", "approach", "charges", "powered", "premium", "detailed", "clients"]
+    },
+    {
+     "id": "hub/getting-started#whatsapp-mcp",
+     "heading": "WhatsApp MCP",
+     "url": "https://docs.360dialog.com/docs/hub/getting-started#whatsapp-mcp",
+     "excerpt": "This page describes how to connect custom AI agents to the WhatsApp Business Platform using the Model Context Protocol. Follow these steps to connect to MCP. Use this MCP endpoint: Authorize. Use the same email and…",
+     "keywords": ["discover", "detailed", "log", "dialog", "info", "password", "test", "tools"]
+    },
+    {
+     "id": "hub/getting-started#meta-business-agent",
+     "heading": "Meta Business Agent",
+     "url": "https://docs.360dialog.com/docs/hub/getting-started#meta-business-agent",
+     "excerpt": "The Meta Business Agent (currently in Beta) delivers automated, conversational flows powered directly by Meta AI, fully integrated with internal business systems and customer tools. At this moment, it is possible to…",
+     "keywords": ["everyone", "roll", "onboard", "detailed", "live", "configure", "eligibility", "enable"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/hub/channels",
+   "title": "Channels",
+   "description": "This page describes the channels (phone numbers) section in the 360dialog dialog Hub.",
+   "sections": [
+    {
+     "id": "hub/channels",
+     "heading": "Channels",
+     "url": "https://docs.360dialog.com/docs/hub/channels",
+     "excerpt": "This page describes the channels (phone numbers) section in the 360dialog dialog Hub. The channels section can be used to view key information about a channel. Display Name. Number. Waba Account (name) Status. Business…",
+     "keywords": ["rating", "limit", "quality", "messaging"]
+    },
+    {
+     "id": "hub/channels#display-name",
+     "heading": "Display Name",
+     "url": "https://docs.360dialog.com/docs/hub/channels#display-name",
+     "excerpt": "The current display name can be visible here.",
+     "keywords": []
+    },
+    {
+     "id": "hub/channels#number",
+     "heading": "Number",
+     "url": "https://docs.360dialog.com/docs/hub/channels#number",
+     "excerpt": "All numbers associated with the particular client account can be found here.",
+     "keywords": []
+    },
+    {
+     "id": "hub/channels#waba-account",
+     "heading": "Waba Account",
+     "url": "https://docs.360dialog.com/docs/hub/channels#waba-account",
+     "excerpt": "The WhatsApp Business Account (WABA) name associated with the number can be found here.",
+     "keywords": []
+    },
+    {
+     "id": "hub/channels#status",
+     "heading": "Status",
+     "url": "https://docs.360dialog.com/docs/hub/channels#status",
+     "excerpt": "Channel status can be found here. The status may be one of the following: Status Description Ready This number is active and ready to send and receive messages. Setting up We’re finalizing the setup of this number. It…",
+     "keywords": ["activation", "incoming", "longer", "arrive", "cancellation", "inactive", "preventing", "error"],
+     "codes": ["131070"]
+    },
+    {
+     "id": "hub/channels#business-limit",
+     "heading": "Business Limit",
+     "url": "https://docs.360dialog.com/docs/hub/channels#business-limit",
+     "excerpt": "The current messaging limit can be found here. More info about the limit is available here.",
+     "keywords": []
+    },
+    {
+     "id": "hub/channels#quality-rating",
+     "heading": "Quality Rating",
+     "url": "https://docs.360dialog.com/docs/hub/channels#quality-rating",
+     "excerpt": "The current quality rating can be found here. More info about the quality ratings is available here.",
+     "keywords": []
+    },
+    {
+     "id": "hub/channels#add-channel",
+     "heading": "Add Channel",
+     "url": "https://docs.360dialog.com/docs/hub/channels#add-channel",
+     "excerpt": "The option to add a new channel can be found here. This button will trigger the onboarding flow as described here.",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/hub/embedded-signup",
+   "title": "Embedded Signup",
+   "description": "This page describes the Embedded Signup flow.",
+   "sections": [
+    {
+     "id": "hub/embedded-signup",
+     "heading": "Embedded Signup",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup",
+     "excerpt": "This page describes the Embedded Signup flow. The Embedded Signup is a streamlined onboarding process offered by Meta that enables businesses to sign up for the WhatsApp Business Platform directly through 360dialog.…",
+     "keywords": ["yes", "option", "check", "choose", "correct", "move", "number", "phone"]
+    },
+    {
+     "id": "hub/embedded-signup#prerequisites",
+     "heading": "Prerequisites",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#prerequisites",
+     "excerpt": "To launch the Embedded Signup flow and register a phone number, you must have the following: 360dialog Account. A valid business phone number. Meta Business Portfolio (*not applicable for COEX numbers using WhatsApp…",
+     "keywords": ["website", "having", "live", "section", "take", "info", "accessible", "approvals"]
+    },
+    {
+     "id": "hub/embedded-signup#embedded-signup-flow",
+     "heading": "Embedded Signup Flow",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#embedded-signup-flow",
+     "excerpt": "Follow these steps to launch the Embedded Signup. Note: The Embedded Signup uses Facebook Login, so only the owner or administrator of the Business Portfolio can start and complete the flow. Third-party providers are…",
+     "keywords": ["partner", "add", "channel", "button", "integration", "disabled", "behalf", "paid"]
+    },
+    {
+     "id": "hub/embedded-signup#select-a-pricing-plan",
+     "heading": "Select a Pricing Plan",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#select-a-pricing-plan",
+     "excerpt": "Select the desired pricing plan and click Continue.",
+     "keywords": []
+    },
+    {
+     "id": "hub/embedded-signup#add-payment-method-if-applicable",
+     "heading": "Add payment method (if applicable)",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#add-payment-method-if-applicable",
+     "excerpt": "Direct payment clients need to have a valid payment method. They can create it during the onboarding if they do not have one yet. For clients for whom this step is not relevant, it is skipped (e.g., partner payment…",
+     "keywords": ["model", "created", "already"]
+    },
+    {
+     "id": "hub/embedded-signup#enter-phone-number",
+     "heading": "Enter phone number",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#enter-phone-number",
+     "excerpt": "Please enter the phone number and click Next.",
+     "keywords": []
+    },
+    {
+     "id": "hub/embedded-signup#check-if-the-number-is-already-in-use",
+     "heading": "Check if the number is already in use",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#check-if-the-number-is-already-in-use",
+     "excerpt": "Four options will be shown: No, it's not connected\\ Phone number is not connected to WhatsApp yet. Yes, Personal app\\ Phone number is currently connected to the WhatsApp personal app. Yes, Business app\\ Phone number is…",
+     "keywords": ["provider", "option", "table", "select", "fresh", "adds", "onboarded", "bsp"]
+    },
+    {
+     "id": "hub/embedded-signup#launch-embedded-signup",
+     "heading": "Launch Embedded Signup",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#launch-embedded-signup",
+     "excerpt": "Click on the Embedded Signup button. Review and accept the terms provided by Meta by clicking Continue.",
+     "keywords": []
+    },
+    {
+     "id": "hub/embedded-signup#add-number",
+     "heading": "Add Number",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#add-number",
+     "excerpt": "This screen lets the business customer enter a new business phone number, or select an existing phone number from the dropdown, to associate with their WhatsApp account: Learn more about phone numbers and eligibility…",
+     "keywords": ["requirements"]
+    },
+    {
+     "id": "hub/embedded-signup#phone-number-dropdown",
+     "heading": "Phone number dropdown",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#phone-number-dropdown",
+     "excerpt": "The phone number dropdown offers two ways to supply a number: *Enter a new phone number*, or *use a display name with a virtual number instead*. Below those, it lists the business phone numbers already associated with…",
+     "keywords": ["option", "select", "eligibility", "register", "requirements", "provided", "owned", "search"],
+     "codes": ["555"]
+    },
+    {
+     "id": "hub/embedded-signup#phone-number-verification-screen",
+     "heading": "Phone number verification screen",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#phone-number-verification-screen",
+     "excerpt": "This screen lets the business customer verify ownership of the phone number entered in the previous step. The customer can choose to receive the verification code via SMS or voice call from this screen, then submit the…",
+     "keywords": ["complete"]
+    },
+    {
+     "id": "hub/embedded-signup#business-asset-selection-screen",
+     "heading": "Business asset selection screen",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#business-asset-selection-screen",
+     "excerpt": "This screen lets the business customer select existing business assets, such as a Meta business portfolio and WhatsApp account, to use with the new phone number.\\ Customers can also create new assets if they have not…",
+     "keywords": ["already", "greyed", "hold", "selects", "selected", "fields", "pre", "reached"]
+    },
+    {
+     "id": "hub/embedded-signup#new-business-creation-screen",
+     "heading": "New business creation screen",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#new-business-creation-screen",
+     "excerpt": "This screen lets the business customer create a new business portfolio or WhatsApp account if no suitable existing asset is available.",
+     "keywords": []
+    },
+    {
+     "id": "hub/embedded-signup#review-what-you-will-share-with-360dialog",
+     "heading": "Review what you will share with 360dialog",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#review-what-you-will-share-with-360dialog",
+     "excerpt": "This screen indicates what info is shared with us, 360Dialog. Please check and finish Embedded Signup by clicking \"Confirm\".",
+     "keywords": []
+    },
+    {
+     "id": "hub/embedded-signup#connecting-your-account",
+     "heading": "Connecting your account",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#connecting-your-account",
+     "excerpt": "This may take a few moments. Please don´t close the screen.",
+     "keywords": []
+    },
+    {
+     "id": "hub/embedded-signup#enter-the-confirmation-code",
+     "heading": "Enter the confirmation code",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#enter-the-confirmation-code",
+     "excerpt": "Please do the OTP verification.",
+     "keywords": []
+    },
+    {
+     "id": "hub/embedded-signup#finish-the-embedded-signup",
+     "heading": "Finish the Embedded Signup",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#finish-the-embedded-signup",
+     "excerpt": "Once the verification is done, you will see the screen from step 14 for a moment. Once the number is successfully onboarded, you can finish the Embedded Signup by clicking Finish.",
+     "keywords": []
+    },
+    {
+     "id": "hub/embedded-signup#the-number-is-connected",
+     "heading": "The number is connected",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#the-number-is-connected",
+     "excerpt": "The Embedded Signup window will be automatically closed, and you will be redirected back to the 360Dialog Hub or to the partner application. *",
+     "keywords": []
+    },
+    {
+     "id": "hub/embedded-signup#faq",
+     "heading": "FAQ",
+     "url": "https://docs.360dialog.com/docs/hub/embedded-signup#faq",
+     "excerpt": "Can I register a number that’s connected to an IVR system? Yes, but the number must be able to receive the WhatsApp verification code. WhatsApp only supports two verification methods: Voice call – An automated English…",
+     "keywords": ["registration", "sms", "admin", "business", "manager", "redirect", "sender", "ids"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/hub/api-key",
+   "title": "API Keys",
+   "description": "This page describes API Key management using the 360dialog Hub.",
+   "sections": [
+    {
+     "id": "hub/api-key",
+     "heading": "API Keys",
+     "url": "https://docs.360dialog.com/docs/hub/api-key",
+     "excerpt": "This page describes API Key management using the 360dialog Hub. API keys are necessary for using the 360Dialog API. API keys are generated per phone number.",
+     "keywords": []
+    },
+    {
+     "id": "hub/api-key#who-can-generate-an-api-key",
+     "heading": "Who can generate an API key?",
+     "url": "https://docs.360dialog.com/docs/hub/api-key#who-can-generate-an-api-key",
+     "excerpt": "The ability to generate an API key depends on the phone number's payment method and the Partner's access to that number. 360Dialog direct clients Can manage their API Key in the 360Dialog Hub at anytime. Partner´s…",
+     "keywords": ["integration", "reclaim", "responsible", "removed", "creating", "own", "case", "contact"]
+    },
+    {
+     "id": "hub/api-key#how-to-generate-an-api-key",
+     "heading": "How to Generate an API Key",
+     "url": "https://docs.360dialog.com/docs/hub/api-key#how-to-generate-an-api-key",
+     "excerpt": "After successful onboarding, the \"Generate API Key\" option will be enabled, depending on the onboarding type. For safety reasons, the API key will show up only once. Make sure to store the key in a safe place before…",
+     "keywords": ["click", "section", "generating", "dots", "revoke", "closing", "keys", "creation"]
+    },
+    {
+     "id": "hub/api-key#partner-generated-api-keys",
+     "heading": "Partner-generated API keys",
+     "url": "https://docs.360dialog.com/docs/hub/api-key#partner-generated-api-keys",
+     "excerpt": "During onboarding, partner access is granted upon acceptance of the terms. Once the number is connected, the integration partner is responsible for creating the API Key, and the client can´t do this. The client will see…",
+     "keywords": ["managed"]
+    },
+    {
+     "id": "hub/api-key#how-to-check-if-you-have-permission",
+     "heading": "How to check & manage Partner Access",
+     "url": "https://docs.360dialog.com/docs/hub/api-key#how-to-check-if-you-have-permission",
+     "excerpt": "Partner Access can be checked in the 360dialog Hub → Channels → Exact Channel → API Settings. Clients can toggle the Partner Access at anytime. Please be aware that once the Partner Access is removed, the integration…",
+     "keywords": ["expected", "work"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/hub/webhook-url",
+   "title": "Webhook URL",
+   "description": "This page describes how you can manage channel and webhook URLs.",
+   "sections": [
+    {
+     "id": "hub/webhook-url",
+     "heading": "Webhook URL",
+     "url": "https://docs.360dialog.com/docs/hub/webhook-url",
+     "excerpt": "This page describes how you can manage channel and webhook URLs. Adding or updating a channel or WhatsApp Business Account (WABA) webhook can be done directly from the 360dialog Hub.",
+     "keywords": []
+    },
+    {
+     "id": "hub/webhook-url#add-update-webhook-url",
+     "heading": "Add/Update webhook URL",
+     "url": "https://docs.360dialog.com/docs/hub/webhook-url#add-update-webhook-url",
+     "excerpt": "Select the WhatsApp number to update. Go to the API Settings section and click on the pencil icon or three dots. It is possible to edit the channel webhook or the WABA webhook. WABA Webhook\\ WhatsApp events related to…",
+     "keywords": ["contained", "endpoint", "save", "enter", "updated", "email", "sent", "single"]
+    },
+    {
+     "id": "hub/webhook-url#remove-webhook-url",
+     "heading": "Remove webhook URL",
+     "url": "https://docs.360dialog.com/docs/hub/webhook-url#remove-webhook-url",
+     "excerpt": "Go to the API Settings section and click on edit the webhook URL you want to remove. Remove the webhook URL. Click on Save and confirm the removal.",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/hub/template-management-ui",
+   "title": "Templates",
+   "description": "This page describes how to create and manage templates using the 360dialog Hub.",
+   "sections": [
+    {
+     "id": "hub/template-management-ui",
+     "heading": "Templates",
+     "url": "https://docs.360dialog.com/docs/hub/template-management-ui",
+     "excerpt": "This page describes how to create and manage templates using the 360dialog Hub.",
+     "keywords": []
+    },
+    {
+     "id": "hub/template-management-ui#template-overview",
+     "heading": "Template Overview",
+     "url": "https://docs.360dialog.com/docs/hub/template-management-ui#template-overview",
+     "excerpt": "The template page displays a list of all templates associated with WhatsApp Business Account (WABA). Each WABA maintains its own set of message templates. To manage these assets, navigate to: 360dialog Hub > Channels>…",
+     "keywords": ["search", "edited", "last", "submitted", "create", "view", "language", "insert"]
+    },
+    {
+     "id": "hub/template-management-ui#template-approval-process",
+     "heading": "Template Approval Process",
+     "url": "https://docs.360dialog.com/docs/hub/template-management-ui#template-approval-process",
+     "excerpt": "All templates must undergo a review process by Meta before they can be sent to customers. The status of this review is indicated in the Hub. Template status Description Draft The template has been created but not yet…",
+     "keywords": ["ready", "reviewing", "denied", "temporarily", "recipients", "paused", "submitted", "low"]
+    },
+    {
+     "id": "hub/template-management-ui#creating-templates",
+     "heading": "Creating Templates",
+     "url": "https://docs.360dialog.com/docs/hub/template-management-ui#creating-templates",
+     "excerpt": "To begin the creation process, click New template on the Templates homepage. When defining a new template, the following fields must be completed: Category - Select the category that best fits the intent (Marketing…",
+     "keywords": ["line", "body", "header", "row", "buttons", "breaks", "shows", "footer"],
+     "codes": ["234", "512", "567", "890"]
+    },
+    {
+     "id": "hub/template-management-ui#template-variables",
+     "heading": "Template Variables",
+     "url": "https://docs.360dialog.com/docs/hub/template-management-ui#template-variables",
+     "excerpt": "Variables allow for the insertion of dynamic, personalized content into message templates. This ensures that a single template can be used for multiple unique customers by pulling data such as names, order numbers, or…",
+     "keywords": ["brackets", "curly", "database", "dates", "double", "represented", "containing", "appointment"]
+    },
+    {
+     "id": "hub/template-management-ui#media-template-building-blocks",
+     "heading": "Media Template Building Blocks",
+     "url": "https://docs.360dialog.com/docs/hub/template-management-ui#media-template-building-blocks",
+     "excerpt": "Block Supported Content Description Header Text, Image, Video, or Document The top section of the message. If text is used, it supports one variable {{1}}. Media files must be provided via a valid URL. Body Text and…",
+     "keywords": ["variables", "reply", "bottom", "discount", "ideal", "interactivity", "personalisze", "specialised"]
+    },
+    {
+     "id": "hub/template-management-ui#appeal-template-rejections",
+     "heading": "Appeal Template Rejections",
+     "url": "https://docs.360dialog.com/docs/hub/template-management-ui#appeal-template-rejections",
+     "excerpt": "If a template is rejected, an appeal can be lodged. This process is handled directly within the Meta Business Suite > Business Support Home",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/phone-numbers",
+   "title": "Phone Numbers",
+   "description": "This page describes WhatsApp business phone numbers, their requirements, management information, and unique features.",
+   "sections": [
+    {
+     "id": "resources/phone-numbers",
+     "heading": "Phone Numbers",
+     "url": "https://docs.360dialog.com/docs/resources/phone-numbers",
+     "excerpt": "This page describes WhatsApp business phone numbers, their requirements, management information, and unique features.",
+     "keywords": []
+    },
+    {
+     "id": "resources/phone-numbers#registering-business-phone-numbers",
+     "heading": "Registering phone numbers",
+     "url": "https://docs.360dialog.com/docs/resources/phone-numbers#registering-business-phone-numbers",
+     "excerpt": "A valid business phone number must be registered before it can be used to send and receive messages via the WhatsApp Business Platform. Registered numbers can still be used for everyday purposes, such as calling and…",
+     "keywords": ["messenger", "first", "intention", "unbanned", "banned", "unless", "deleted", "appeal"]
+    },
+    {
+     "id": "resources/phone-numbers#eligibility-requirements",
+     "heading": "Eligibility requirements",
+     "url": "https://docs.360dialog.com/docs/resources/phone-numbers#eligibility-requirements",
+     "excerpt": "To register a phone number for use with 360dialog, the number must meet the following criteria: The number must be owned by the business. Unless using a +1555 number - see below. It must include a valid country code and…",
+     "keywords": ["recommended", "scalability", "integrating", "reliability", "term", "short", "dedicated", "sms"],
+     "codes": ["555"]
+    },
+    {
+     "id": "resources/phone-numbers#registered-number-cap",
+     "heading": "Registered Number Cap / Phone number limits",
+     "url": "https://docs.360dialog.com/docs/resources/phone-numbers#registered-number-cap",
+     "excerpt": "New business portfolios are initially capped at 2 registered business phone numbers, which can increase up to 20. The limit may automatically increase if the business is verified or a phone number has reached the…",
+     "keywords": ["scores", "business_capability_update", "hasn", "increased", "enough", "week", "evaluate", "threshold"],
+     "codes": ["2000"]
+    },
+    {
+     "id": "resources/phone-numbers#view-phone-numbers-in-whatsapp-manager",
+     "heading": "View Phone numbers in WhatsApp Manager",
+     "url": "https://docs.360dialog.com/docs/resources/phone-numbers#view-phone-numbers-in-whatsapp-manager",
+     "excerpt": "Business phone numbers and their current status appear in the Status column in the WhatsApp Manager > Account tools > Phone numbers panel. Login Meta Business Manager > Settings Go to WhatsApp Accounts > WhatsApp…",
+     "keywords": ["displayed", "navigate", "number"]
+    },
+    {
+     "id": "resources/phone-numbers#downgrade-phone-numbers",
+     "heading": "Downgrade Phone Numbers",
+     "url": "https://docs.360dialog.com/docs/resources/phone-numbers#downgrade-phone-numbers",
+     "excerpt": "Deleting (also known as downgrading) a phone number from the WhatsApp Business Platform makes it possible to: Use the phone number on the personal WhatsApp app, or the WhatsApp Business app. Re-register the phone number…",
+     "keywords": ["manager", "deleted", "delete", "press", "deletion", "clients", "meta", "locate"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/phone-numbers/display-names",
+   "title": "Display Names",
+   "description": "Learn how display names work in the WhatsApp Business Platform.",
+   "sections": [
+    {
+     "id": "resources/phone-numbers/display-names",
+     "heading": "Display Names",
+     "url": "https://docs.360dialog.com/docs/resources/phone-numbers/display-names",
+     "excerpt": "Learn how display names work in the WhatsApp Business Platform. A display name represents the business name shown to users in chats and notifications. It is intended to help users identify the business they are chatting…",
+     "keywords": ["qualify", "visible", "gets", "review", "first", "checked", "coex", "compliant"]
+    },
+    {
+     "id": "resources/phone-numbers/display-names#meta-principles-for-display-names",
+     "heading": "Meta Principles for Display Names",
+     "url": "https://docs.360dialog.com/docs/resources/phone-numbers/display-names#meta-principles-for-display-names",
+     "excerpt": "Display names must match exactly how your brand appears on your website - including capitalization, spacing, and letter casing. For example, variations in casing or spacing (e.g., *BrandName*, *Brandname*, *brandname*…",
+     "keywords": ["name", "company", "accepted", "produce", "fresh", "external", "branding", "relationship"]
+    },
+    {
+     "id": "resources/phone-numbers/display-names#how-to-change-display-name",
+     "heading": "How to Change Display Name",
+     "url": "https://docs.360dialog.com/docs/resources/phone-numbers/display-names#how-to-change-display-name",
+     "excerpt": "A phone number's display name is part of its business profile. The display name can be changed in either the 360Dialog Hub, or on WhatsApp Manager. 360Dialog Hub You can follow the steps in this guide to change a phone…",
+     "keywords": ["profiles", "interface", "directly", "meta"]
+    },
+    {
+     "id": "resources/phone-numbers/display-names#display-name-rejection-and-appeals",
+     "heading": "Display Name Rejection and Appeals",
+     "url": "https://docs.360dialog.com/docs/resources/phone-numbers/display-names#display-name-rejection-and-appeals",
+     "excerpt": "Initial Validation Steps. In case of a display name rejection, it is important to first verify the following details: Business Legal Name - Verify the Business Legal Name listed in the Business Info section of the Meta…",
+     "keywords": ["website", "requested", "correlation", "mismatch", "approval", "clear", "rejected", "branding"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/phone-numbers/quality-rating",
+   "title": "Quality rating",
+   "description": "This page describes phone number's quality rating.",
+   "sections": [
+    {
+     "id": "resources/phone-numbers/quality-rating",
+     "heading": "Quality rating",
+     "url": "https://docs.360dialog.com/docs/resources/phone-numbers/quality-rating",
+     "excerpt": "This page describes phone number's quality rating.",
+     "keywords": []
+    },
+    {
+     "id": "resources/phone-numbers/quality-rating#phone-number-quality-rating",
+     "heading": "Phone Number Quality Rating",
+     "url": "https://docs.360dialog.com/docs/resources/phone-numbers/quality-rating#phone-number-quality-rating",
+     "excerpt": "The phone number quality rating reflects how recipients respond to messages sent from a WhatsApp Business phone number over the previous seven days. The rating is primarily determined by customer feedback signals…",
+     "keywords": ["blocks", "reports", "related", "including", "messaging"]
+    },
+    {
+     "id": "resources/phone-numbers/quality-rating#where-to-find-the-quality-rating",
+     "heading": "Where to Find the Quality Rating",
+     "url": "https://docs.360dialog.com/docs/resources/phone-numbers/quality-rating#where-to-find-the-quality-rating",
+     "excerpt": "The quality rating is available in: Meta Business Manager > WhatsApp Manager > Phone Numbers. The Quality rating column displays the current status of each phone number. *",
+     "keywords": []
+    },
+    {
+     "id": "resources/phone-numbers/quality-rating#quality-rating-states",
+     "heading": "Quality Rating States",
+     "url": "https://docs.360dialog.com/docs/resources/phone-numbers/quality-rating#quality-rating-states",
+     "excerpt": "The following quality states may appear: :green_circle: High quality. :yellow_circle: Medium quality. :red_circle: Low quality. Maintaining a Green quality rating may enable eligibility for additional messaging…",
+     "keywords": ["hover", "yellow", "red", "insights", "features", "block", "view", "feedback"]
+    },
+    {
+     "id": "resources/phone-numbers/quality-rating#customer-block-reasons",
+     "heading": "Customer Block Reasons",
+     "url": "https://docs.360dialog.com/docs/resources/phone-numbers/quality-rating#customer-block-reasons",
+     "excerpt": "When a WhatsApp user blocks a business, they may optionally select a reason. These signals contribute to the quality rating calculation. Possible block reasons include: No longer needed. Didn’t sign up. Spam. Offensive…",
+     "keywords": ["adjustment", "indicators", "require", "reduce", "identify", "future", "practices", "help"]
+    },
+    {
+     "id": "resources/phone-numbers/quality-rating#viewing-historical-quality-data",
+     "heading": "Viewing Historical Quality Data",
+     "url": "https://docs.360dialog.com/docs/resources/phone-numbers/quality-rating#viewing-historical-quality-data",
+     "excerpt": "To review quality performance over the past 30 days: Navigate to the Phone Numbers list in WhatsApp Manager. Click the icon in the Settings column. The historical view displays the lowest quality rating recorded for…",
+     "keywords": ["helping", "influenced", "trends", "identify", "day", "changes", "events"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/wabas",
+   "title": "WhatsApp Accounts",
+   "description": "This page describes the structure, limitations, and policy enforcement rules of WhatsApp Accounts on the WhatsApp Business Platform.",
+   "sections": [
+    {
+     "id": "resources/wabas",
+     "heading": "WhatsApp Accounts",
+     "url": "https://docs.360dialog.com/docs/resources/wabas",
+     "excerpt": "This page describes the structure, limitations, and policy enforcement rules of WhatsApp Accounts on the WhatsApp Business Platform. Current account model has two entities: WhatsApp account (WAAC): holds the phone…",
+     "keywords": ["provider", "messaging", "billing", "routing", "october", "waba", "shared", "number"],
+     "codes": ["2026", "131070"]
+    },
+    {
+     "id": "resources/wabas#access-whatsapp-account-waac",
+     "heading": "Access WhatsApp account (WAAC)",
+     "url": "https://docs.360dialog.com/docs/resources/wabas#access-whatsapp-account-waac",
+     "excerpt": "Can be viewed in Meta Business Manager > WhatsApp Accounts.",
+     "keywords": []
+    },
+    {
+     "id": "resources/wabas#limitations",
+     "heading": "Limitations",
+     "url": "https://docs.360dialog.com/docs/resources/wabas#limitations",
+     "excerpt": "A WhatsApp account (WAAC) can have a maximum of 250 message templates. Meta Business Accounts are initially limited to 2 registered business phone numbers, but this limit can be increased to up to 20. See Registered…",
+     "keywords": ["waacs", "zone", "attached", "currency", "edited", "credit", "line", "limits"]
+    },
+    {
+     "id": "resources/wabas#message-limits",
+     "heading": "Message Limits",
+     "url": "https://docs.360dialog.com/docs/resources/wabas#message-limits",
+     "excerpt": "Phone number Messaging limits are calculated and set at the business portfolio level and are shared by all business phone numbers within a portfolio. Read more about message limits. WhatsApp account (WAAC). Each WAAC…",
+     "keywords": ["shown", "unique", "accounts", "page", "name"]
+    },
+    {
+     "id": "resources/wabas#create-a-waac",
+     "heading": "Create a WAAC",
+     "url": "https://docs.360dialog.com/docs/resources/wabas#create-a-waac",
+     "excerpt": "The only method to create a WAAC with 360dialog is by using the Embedded Signup flow. This is required to access 360dialog's Credit Line. If the phone number is already on the WhatsApp Business Platform with another…",
+     "keywords": ["provider", "creates", "move", "account", "existing", "messaging"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/wabas/messaging-limits",
+   "title": "Messaging Limits",
+   "description": "This page describes messaging limits on the WhatsApp Business Platform, how they are calculated, and how automatic scaling increases messaging capacity over time.",
+   "sections": [
+    {
+     "id": "resources/wabas/messaging-limits",
+     "heading": "Messaging Limits",
+     "url": "https://docs.360dialog.com/docs/resources/wabas/messaging-limits",
+     "excerpt": "This page describes messaging limits on the WhatsApp Business Platform, how they are calculated, and how automatic scaling increases messaging capacity over time. Messaging limits define the maximum number of unique…",
+     "keywords": ["demonstrate", "gradually", "moving", "protect", "responsible", "quality", "activity", "designed"]
+    },
+    {
+     "id": "resources/wabas/messaging-limits#how-messaging-limits-work",
+     "heading": "How Messaging Limits Work",
+     "url": "https://docs.360dialog.com/docs/resources/wabas/messaging-limits#how-messaging-limits-work",
+     "excerpt": "Messaging limits are applied at the Business Portfolio level and shared across all registered business phone numbers. This means that if a business portfolio has multiple business phone numbers, it’s possible for one…",
+     "keywords": ["capability", "consume", "toward", "count", "given", "period", "conversations", "outside"]
+    },
+    {
+     "id": "resources/wabas/messaging-limits#default-messaging-limit",
+     "heading": "Default Messaging Limit",
+     "url": "https://docs.360dialog.com/docs/resources/wabas/messaging-limits#default-messaging-limit",
+     "excerpt": "Newly created business accounts begin with a messaging limit of 250 unique users per 24 hours. Meta Provided (555) Phone Numbers\\ A +1 555 number cannot send messages until the Meta Business Portfolio is verified, or…",
+     "keywords": ["scaling", "automatic", "controlled", "tiers", "unlimited", "manually", "increases", "requested"]
+    },
+    {
+     "id": "resources/wabas/messaging-limits#increasing-the-messaging-limit",
+     "heading": "Increasing the messaging limit",
+     "url": "https://docs.360dialog.com/docs/resources/wabas/messaging-limits#increasing-the-messaging-limit",
+     "excerpt": "Increase the messaging limit to 2,000 by completing the scaling paths below. Then, Meta will automatically increase the limit to the next higher limit if the automatic scaling criteria is met. Messaging limit increases…",
+     "keywords": ["entirely", "bsps", "controlled", "introduction", "alternate", "manually", "longer", "request"]
+    },
+    {
+     "id": "resources/wabas/messaging-limits#scaling-paths",
+     "heading": "Scaling paths",
+     "url": "https://docs.360dialog.com/docs/resources/wabas/messaging-limits#scaling-paths",
+     "excerpt": "Verify the business⁠ using Classic Business Verification or PLBV. Send 2,000 delivered messages outside of customer service windows to unique WhatsApp user phone numbers within a 30-day moving period, using templates…",
+     "keywords": ["alerts", "denied", "limit", "developer", "quality", "email", "analysis", "analyze"]
+    },
+    {
+     "id": "resources/wabas/messaging-limits#automatic-scaling",
+     "heading": "Automatic scaling",
+     "url": "https://docs.360dialog.com/docs/resources/wabas/messaging-limits#automatic-scaling",
+     "excerpt": "After a messaging limit reaches 2,000 users, Meta evaluates the account continuously for further increases. Automatic scaling considers the following criteria: High message quality across phone numbers and templates.…",
+     "keywords": ["half", "six", "conditions", "least", "met", "tier", "typically", "usage"]
+    },
+    {
+     "id": "resources/wabas/messaging-limits#checking-the-messaging-limits",
+     "heading": "Checking the messaging limits",
+     "url": "https://docs.360dialog.com/docs/resources/wabas/messaging-limits#checking-the-messaging-limits",
+     "excerpt": "The message limit can be checked via Meta Business Suite > WhatsApp Manager⁠ > Account tools > Messaging limits.",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/wabas/waba-status",
+   "title": "WABA Status",
+   "description": "This page describes WhatsApp Business Account status, what each status means, and how status changes affect messaging capabilities on the WhatsApp Business Platform.",
+   "sections": [
+    {
+     "id": "resources/wabas/waba-status",
+     "heading": "WABA Status",
+     "url": "https://docs.360dialog.com/docs/resources/wabas/waba-status",
+     "excerpt": "This page describes WhatsApp Business Account status, what each status means, and how status changes affect messaging capabilities on the WhatsApp Business Platform. A WhatsApp Business Account (WABA) status reflects…",
+     "keywords": ["affects", "determines", "partially", "policy", "evaluates", "state", "occur", "remain"]
+    },
+    {
+     "id": "resources/wabas/waba-status#view-waba-status",
+     "heading": "View WABA Status",
+     "url": "https://docs.360dialog.com/docs/resources/wabas/waba-status#view-waba-status",
+     "excerpt": "WABA status is visible on the WhatsApp Account in Meta Business Suite. On this WABA, the Account status is Approved.",
+     "keywords": []
+    },
+    {
+     "id": "resources/wabas/waba-status#whatsapp-business-messaging-policy",
+     "heading": "WhatsApp Business Messaging Policy",
+     "url": "https://docs.360dialog.com/docs/resources/wabas/waba-status#whatsapp-business-messaging-policy",
+     "excerpt": "The WhatsApp Business Messaging Policy defines the rules businesses must follow when communicating with users on the WhatsApp Business Platform. It establishes what types of messages are allowed, how users must be…",
+     "keywords": ["enforced", "integrations", "contacted", "consent", "providers", "safety", "handle", "published"]
+    },
+    {
+     "id": "resources/wabas/waba-status#waba-statuses",
+     "heading": "WABA Statuses",
+     "url": "https://docs.360dialog.com/docs/resources/wabas/waba-status#waba-statuses",
+     "excerpt": "WABA Status Description Approved :green_circle: The WABA is approved for use and has no restrictions. Review in progress :yellow_circle: This account is currently being reviewed by Meta. A notification will be triggered…",
+     "keywords": ["guidelines", "red_circle", "disabled", "adjustments", "rectified", "teh", "policy", "meeting"]
+    },
+    {
+     "id": "resources/wabas/waba-status#policy-enforcement",
+     "heading": "Policy Enforcement",
+     "url": "https://docs.360dialog.com/docs/resources/wabas/waba-status#policy-enforcement",
+     "excerpt": "The WhatsApp Business account receives a warning about the violated policy if Meta identifies activities against WhatsApp Policies. If the warning is repeated and high-risk, such as adult content, sale of alcohol and…",
+     "keywords": ["drugs", "disabled", "adding", "violation", "initiated", "home", "error", "violations"],
+     "codes": ["131031"]
+    },
+    {
+     "id": "resources/wabas/waba-status#receiving-policy-warnings",
+     "heading": "Receiving Policy Warnings",
+     "url": "https://docs.360dialog.com/docs/resources/wabas/waba-status#receiving-policy-warnings",
+     "excerpt": "Monitoring responsibilities\\ Monitoring policy warnings is critical for maintaining access to the WhatsApp Business Platform. When a violation occurs, Meta may issue warnings before applying stricter enforcement actions…",
+     "keywords": ["violations", "notifications", "disablement", "restrictions", "email", "center", "account", "displayed"]
+    },
+    {
+     "id": "resources/wabas/waba-status#enforcement-actions",
+     "heading": "Appeal Policy Violations",
+     "url": "https://docs.360dialog.com/docs/resources/wabas/waba-status#enforcement-actions",
+     "excerpt": "If a WABA is disabled, it may be possible to appeal the decision via Business Support Home.",
+     "keywords": []
+    },
+    {
+     "id": "resources/wabas/waba-status#preventing-future-violations",
+     "heading": "Preventing Future Violations",
+     "url": "https://docs.360dialog.com/docs/resources/wabas/waba-status#preventing-future-violations",
+     "excerpt": "Read the Commerce and Business Policies and review this article that answers Frequently Asked Questions about these policies. Integrate with webhooks and receive real-time notifications. Adjust behavior on the platform…",
+     "keywords": ["website", "portfolio", "information", "catalog", "verify", "checklist", "ensure", "prohibited"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/meta-business-verification",
+   "title": "Meta Business Verification",
+   "description": "",
+   "sections": [
+    {
+     "id": "resources/meta-business-verification#about-meta-business-verification",
+     "heading": "About Meta Business Verification",
+     "url": "https://docs.360dialog.com/docs/resources/meta-business-verification#about-meta-business-verification",
+     "excerpt": "Business verification is required to access certain WhatsApp API features, advertising, developer, billing and spending features. While not mandatory for all businesses, verification is required to scale on the WhatsApp…",
+     "keywords": ["platform"]
+    },
+    {
+     "id": "resources/meta-business-verification#verification-paths",
+     "heading": "Verification Paths",
+     "url": "https://docs.360dialog.com/docs/resources/meta-business-verification#verification-paths",
+     "excerpt": "Business verification can be initiated using different methods:\\ Partner-led Business Verification (PLBV): The fastest, easiest and most reliable\\ way to verify businesses on the WhatsApp Business Platform and can…",
+     "keywords": ["classic", "subscription", "centre", "leverage", "strong", "contacting", "presence", "benefits"]
+    },
+    {
+     "id": "resources/meta-business-verification#accepted-documents-types",
+     "heading": "Accepted documents types",
+     "url": "https://docs.360dialog.com/docs/resources/meta-business-verification#accepted-documents-types",
+     "excerpt": "Businesses will need to upload official documents in Meta Business Suite or using PLBV to prove that the business is registered. Because legal document requirements vary by country, Meta provides a country-specific list…",
+     "keywords": ["certificate", "statement", "bill", "bank", "incorporation", "tax", "utility", "ein"]
+    },
+    {
+     "id": "resources/meta-business-verification#common-reasons-for-rejection",
+     "heading": "Common Reasons for rejection",
+     "url": "https://docs.360dialog.com/docs/resources/meta-business-verification#common-reasons-for-rejection",
+     "excerpt": "Although Meta unable to share the specific reason behind rejections, as verification decisions are made by a separate review team and these details are protected under our security and privacy protocols, here are some…",
+     "keywords": ["documents", "profile", "business", "appealing", "cropped", "legible", "original", "originals"]
+    },
+    {
+     "id": "resources/meta-business-verification#next-step-how-to-guides",
+     "heading": "Next Step: How-to Guides",
+     "url": "https://docs.360dialog.com/docs/resources/meta-business-verification#next-step-how-to-guides",
+     "excerpt": "For step-by-step instructions, see: Partner-led Business Verification (PLBV) for WhatsApp. Classic Business Verification. Meta Verified for Business.",
+     "keywords": []
+    },
+    {
+     "id": "resources/meta-business-verification#faqs",
+     "heading": "FAQs",
+     "url": "https://docs.360dialog.com/docs/resources/meta-business-verification#faqs",
+     "excerpt": "Is Business Verification the same as the blue badge? No. Verification confirms your Business Manager. The green Official Business Account (OBA) badge is requested separately after verification. Can I show my display…",
+     "keywords": ["full", "name", "controls", "rollout", "passing", "meeting", "april", "yes"]
+    },
+    {
+     "id": "resources/meta-business-verification#references",
+     "heading": "References",
+     "url": "https://docs.360dialog.com/docs/resources/meta-business-verification#references",
+     "excerpt": "Documents for Business Verification. Partner-led Business Verification. Overview. Partner-led Business Verification. Technical documentation. Classic Business Verification. Eligibility requirements for Meta Verified…",
+     "keywords": ["sign", "subscriptions", "businesses"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/templates",
+   "title": "Templates",
+   "description": "Learn how templates can be used to start a conversation with a customer.",
+   "sections": [
+    {
+     "id": "resources/templates",
+     "heading": "Templates",
+     "url": "https://docs.360dialog.com/docs/resources/templates",
+     "excerpt": "Learn how templates can be used to start a conversation with a customer. A business can only send message templates when the business does not have an active conversation with the customer. A conversation becomes active…",
+     "keywords": ["template", "approval", "meta", "disabling", "automatically", "hello_world", "improved", "regards"],
+     "codes": ["250"]
+    },
+    {
+     "id": "resources/templates#create-and-manage-your-template-messages",
+     "heading": "Create and Manage your Template Messages",
+     "url": "https://docs.360dialog.com/docs/resources/templates#create-and-manage-your-template-messages",
+     "excerpt": "There are multiple ways to submit a template message for approval and manage your approved templates.",
+     "keywords": []
+    },
+    {
+     "id": "resources/templates#in-the-360dialog-hub",
+     "heading": "In the 360Dialog Hub",
+     "url": "https://docs.360dialog.com/docs/resources/templates#in-the-360dialog-hub",
+     "excerpt": "The Template Management feature in the 360Dialog WABA Management UI supports both text and media templates. See our Template Message Management documentation.",
+     "keywords": []
+    },
+    {
+     "id": "resources/templates#in-the-api",
+     "heading": "In the API",
+     "url": "https://docs.360dialog.com/docs/resources/templates#in-the-api",
+     "excerpt": "There are multiple ways to submit a Template Message for approval and manage your approved templates. Use the Create new WABA template endpoint to submit new template for approval. You can also retrieve or delete…",
+     "keywords": ["allows", "edit", "elements", "translations", "facebook", "unavailable", "call", "structure"],
+     "codes": ["2025"]
+    },
+    {
+     "id": "resources/templates#create-a-template",
+     "heading": "Create a template",
+     "url": "https://docs.360dialog.com/docs/resources/templates#create-a-template",
+     "endpoint": "POST https://waba-v2.360dialog.io/v1/configs/templates",
+     "excerpt": "POST https://waba-v2.360dialog.io/v1/configs/templates Headers. Name Type Description D360-API-KEY string",
+     "keywords": []
+    },
+    {
+     "id": "resources/templates#get-template-list",
+     "heading": "Get template list",
+     "url": "https://docs.360dialog.com/docs/resources/templates#get-template-list",
+     "endpoint": "GET https://waba-v2.360dialog.io/v1/configs/templates",
+     "excerpt": "GET https://waba-v2.360dialog.io/v1/configs/templates Path Parameters. Name Type Description limit integer default: 1000 offset integer default: 0 sort string Allowed Values: id, name, status filters string A JSON…",
+     "keywords": ["business_templates", "partner_id", "params", "expected", "d360", "object", "headers", "category"]
+    },
+    {
+     "id": "resources/templates#delete-a-template",
+     "heading": "Delete a template",
+     "url": "https://docs.360dialog.com/docs/resources/templates#delete-a-template",
+     "endpoint": "DELETE https://waba-v2.360dialog.io/v1/configs/templates/{template_name}",
+     "excerpt": "DELETE https://waba-v2.360dialog.io/v1/configs/templates/{template_name} Path Parameters. Name Type Description template_name string Headers. Name Type Description D360-API-KEY string Some things to keep in mind before…",
+     "keywords": ["days", "deleted", "languages", "message", "offline", "approved", "deleting", "exists"]
+    },
+    {
+     "id": "resources/templates#edit-waba-template",
+     "heading": "Edit WABA template",
+     "url": "https://docs.360dialog.com/docs/resources/templates#edit-waba-template",
+     "endpoint": "POST https://waba-v2.360dialog.io/v1/configs/templates/{external_id}",
+     "excerpt": "POST https://waba-v2.360dialog.io/v1/configs/templates/{external_id} Request example curl --request POST\\ --url https://waba.360dialog.io/v1/configs/templates/{external_id}\\ --header 'D360-API-KEY: '\\ --header…",
+     "keywords": ["type", "string", "fetched", "description", "external", "name", "path", "application"]
+    },
+    {
+     "id": "resources/templates#template-categories",
+     "heading": "Template Categories",
+     "url": "https://docs.360dialog.com/docs/resources/templates#template-categories",
+     "excerpt": "A template message can have three different categories: Utility - UTILITY - Non-promotional template messages commonly sent in response to user actions or requests. Marketing - MARKETING - Template messages sent for…",
+     "keywords": ["authentication", "differences", "suit", "purposes", "reading", "understand", "deliver", "codes"]
+    },
+    {
+     "id": "resources/templates#template-statuses",
+     "heading": "Template Statuses",
+     "url": "https://docs.360dialog.com/docs/resources/templates#template-statuses",
+     "excerpt": "Once a template is created and approved, it can have the following statuses: In-Review: Indicates that the template is still under review. The review process is done by Meta and it can take up to 24 hours. Rejected: The…",
+     "keywords": ["customers", "negative", "quality", "feedback", "paused", "rating", "status", "disabled"]
+    },
+    {
+     "id": "resources/templates#template-approval-process",
+     "heading": "Template Approval Process",
+     "url": "https://docs.360dialog.com/docs/resources/templates#template-approval-process",
+     "excerpt": "Each template must be reviewed and approved by Meta before you can send them to customers.",
+     "keywords": []
+    },
+    {
+     "id": "resources/templates#category-validation",
+     "heading": "Category Validation",
+     "url": "https://docs.360dialog.com/docs/resources/templates#category-validation",
+     "excerpt": "When you send a template creation request, Meta immediately validate its category using the template categorization guidelines. If Meta agrees with the category you selected, the template status is set to PENDING; the…",
+     "keywords": ["designation", "disagrees", "incorrect_category", "rejected_reason", "tag_content_mismatch", "response", "initial", "returned"]
+    },
+    {
+     "id": "resources/templates#template-review",
+     "heading": "Template Review",
+     "url": "https://docs.360dialog.com/docs/resources/templates#template-review",
+     "excerpt": "Templates with a status of PENDING are undergoing template review. Meta reviews the contents of each newly created or edited template to make sure it adheres to their content guidelines and policies. The review process…",
+     "keywords": ["encounter", "triggers", "support", "listed", "outcome", "delays", "statuses", "approval"]
+    },
+    {
+     "id": "resources/templates#monitoring-status-changes",
+     "heading": "Monitoring Status Changes",
+     "url": "https://docs.360dialog.com/docs/resources/templates#monitoring-status-changes",
+     "excerpt": "Based on the outcome of category validation and template review, Meta will set or change the template's status to one of the following values: APPROVED — The template has passed template review and been approved, and…",
+     "keywords": ["template_message_update", "undergoing", "failed", "pending", "rejected", "active", "businesses", "receive"]
+    },
+    {
+     "id": "resources/templates#template-rejection",
+     "heading": "Template Rejection",
+     "url": "https://docs.360dialog.com/docs/resources/templates#template-rejection",
+     "excerpt": "Submissions are commonly rejected for the following reasons, so make sure you avoid these mistakes. Parameter Formatting. Avoid starting or ending a template with parameters. Avoid having 2 parameters next to each…",
+     "keywords": ["identifiers", "length", "threatening", "variable", "content", "sensitive", "contains", "duplicate"]
+    },
+    {
+     "id": "resources/templates#template-pausing",
+     "heading": "Template Pausing",
+     "url": "https://docs.360dialog.com/docs/resources/templates#template-pausing",
+     "excerpt": "If a message template reaches the lowest quality rating (a status of Active - Low quality), it will automatically be paused for a period of time. Pausing durations are as follows: 1st Instance: Paused for 3 hours. 2nd…",
+     "keywords": ["won", "campaigns", "edit", "sent", "impacted", "suspend", "messaging", "customers"]
+    },
+    {
+     "id": "resources/templates#unpausing",
+     "heading": "Unpausing",
+     "url": "https://docs.360dialog.com/docs/resources/templates#unpausing",
+     "excerpt": "A template will unpause on its own after satisfying the pause duration outlined above. Once unpaused, the template's status will be set to Active and you may begin sending it to customers again. If you haven't suspended…",
+     "keywords": ["paused", "manually", "manager", "campaigns", "anyway", "highlighted", "relied", "hold"]
+    },
+    {
+     "id": "resources/templates#template-read-rates",
+     "heading": "Template Read Rates",
+     "url": "https://docs.360dialog.com/docs/resources/templates#template-read-rates",
+     "excerpt": "Beginning April 1, 2024, Meta is including templates read rates as a key factor in determining the quality of Marketing Message Templates, as an addition to traditional metrics like blocks and reports. This means that…",
+     "keywords": ["engagement", "messages", "engaging", "relevance", "preview", "monitor", "webhook", "improve"]
+    },
+    {
+     "id": "resources/templates#template-appeals",
+     "heading": "Template Appeals",
+     "url": "https://docs.360dialog.com/docs/resources/templates#template-appeals",
+     "excerpt": "You can submit Template Appeals from the WhatsApp Manager. Meta's team reviews the case against the appealed violation and decides the outcome, which typically takes 24 to 48 hours. The appealed violation will either…",
+     "keywords": ["reversed", "documentation", "references", "unchanged", "remain", "cost", "enforcement", "developer"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/templates/template-elements",
+   "title": "Template Elements",
+   "description": "Templates can include text, media, and interactive elements, and can be managed through the Messaging API and WhatsApp Manager.",
+   "sections": [
+    {
+     "id": "resources/templates/template-elements",
+     "heading": "Template Elements",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-elements",
+     "excerpt": "Templates can include text, media, and interactive elements, and can be managed through the Messaging API and WhatsApp Manager. Some features are restricted in the 360Dialog Template Manager UI. For full functionality…",
+     "keywords": []
+    },
+    {
+     "id": "resources/templates/template-elements#variables",
+     "heading": "Variables",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-elements#variables",
+     "excerpt": "Any template that has one or more variables requires a sample in order to be submitted for review. Samples can be added by including the example property in the API request. For example:",
+     "keywords": []
+    },
+    {
+     "id": "resources/templates/template-elements#named-variables",
+     "heading": "Named Variables",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-elements#named-variables",
+     "excerpt": "Examples shown in this page use positional variables like {{1}}, {{2}}, {{3}}. Examples for positional variables are provided in an array like: where \"Emilia\" corresponds to {{1}}, and \"360dialog\" corresponds to {{2}}.…",
+     "keywords": ["dictionary", "becomes", "object", "body_text", "body_text_named_params", "company_name", "customer_first_name", "header_text"]
+    },
+    {
+     "id": "resources/templates/template-elements#headers",
+     "heading": "Headers",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-elements#headers",
+     "excerpt": "Headers are optional components that appear at the top of template messages. Headers support text, media (images, videos, documents), and locations. Templates are limited to one header component. Text Headers. Syntax…",
+     "keywords": ["location", "variable", "image", "example", "properties", "document", "video", "property"]
+    },
+    {
+     "id": "resources/templates/template-elements#body",
+     "heading": "Body",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-elements#body",
+     "excerpt": "Body components are text-only components and are required by all templates. Templates are limited to one body component. Syntax. Properties. Placeholder Description Example Value Array of sample strings. Number of…",
+     "keywords": ["variables", "string", "off", "august", "merchandise", "shop", "match", "included"],
+     "codes": ["1024"]
+    },
+    {
+     "id": "resources/templates/template-elements#footer",
+     "heading": "Footer",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-elements#footer",
+     "excerpt": "Footers are optional text-only components that appear immediately after the body component. Templates are limited to one footer component. Syntax. Properties. Placeholder Description Example Value Text to appear in…",
+     "keywords": ["subscriptions", "manage", "characters", "buttons", "maximum", "marketing", "sent", "template"]
+    },
+    {
+     "id": "resources/templates/template-elements#buttons",
+     "heading": "Buttons",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-elements#buttons",
+     "excerpt": "Buttons are optional interactive components that perform specific actions when tapped. Templates can have a mixture of up to 10 button components total, although there are limits to individual buttons of the same type…",
+     "keywords": ["quick", "reply", "url", "groupings", "remaining", "options", "examples", "single"]
+    },
+    {
+     "id": "resources/templates/template-elements#phone-number-buttons",
+     "heading": "Phone number Buttons",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-elements#phone-number-buttons",
+     "excerpt": "Phone number buttons call the specified business phone number when tapped by the app user. Templates are limited to one phone number button. Syntax Properties Placeholder Description Example Value Alphanumeric string.…",
+     "keywords": ["characters", "maximum", "called", "taps", "label", "display", "text"]
+    },
+    {
+     "id": "resources/templates/template-elements#url-buttons",
+     "heading": "URL Buttons",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-elements#url-buttons",
+     "excerpt": "URL buttons load the specified URL in the device's default web browser when tapped by the app user. Templates are limited to two URL buttons. If you include a button with a variable that is a URL, it must be…",
+     "keywords": ["characters", "urls", "shop", "sample", "cyrillic", "latin", "promo", "luckyshrub"],
+     "codes": ["2000"]
+    },
+    {
+     "id": "resources/templates/template-elements#spm-buttons",
+     "heading": "URL Buttons with Deep Links",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-elements#spm-buttons",
+     "excerpt": "An Android deep link⁠ can be mapped to a marketing template URL button that, when tapped, loads a particular location or content within the app. This feature is available only for Marketing Messages (MM API) Syntax…",
+     "keywords": ["uri", "load", "luckyshrub", "required", "fallback", "www", "com", "summer_solstice"]
+    },
+    {
+     "id": "resources/templates/template-elements#spm-buttons-1",
+     "heading": "SPM Buttons",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-elements#spm-buttons-1",
+     "excerpt": "Single-product message (SPM) buttons are specific, non-customizable buttons that can be mapped to a product in your product catalog. When tapped, they load details about the product, which it pulls from your catalog.…",
+     "keywords": ["card", "carousel", "place", "templates", "add", "order", "users"]
+    },
+    {
+     "id": "resources/templates/template-elements#quick-reply-buttons",
+     "heading": "Quick Reply Buttons",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-elements#quick-reply-buttons",
+     "excerpt": "Quick reply buttons are custom text-only buttons that immediately message you with the specified text string when tapped by the app user. A common use case-case is a button that allows your customer to easily opt-out of…",
+     "keywords": ["url", "groupings", "invalid", "examples", "sample", "example", "designate", "organized"]
+    },
+    {
+     "id": "resources/templates/template-elements#copy-code-buttons",
+     "heading": "Copy Code Buttons",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-elements#copy-code-buttons",
+     "excerpt": "Copy code buttons copy a text string (defined when the template is sent in a template message) to the device's clipboard when tapped by the app user. Templates are limited to one copy code button. Syntax Properties…",
+     "keywords": ["copied", "example", "placeholder", "characters", "maximum", "value", "description"]
+    },
+    {
+     "id": "resources/templates/template-elements#otp-buttons",
+     "heading": "OTP Buttons",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-elements#otp-buttons",
+     "excerpt": "One-time password (OTP) buttons are a special type of URL button used with authentication templates. See Authentication Templates.",
+     "keywords": []
+    },
+    {
+     "id": "resources/templates/template-elements#flows-buttons",
+     "heading": "Flows Buttons",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-elements#flows-buttons",
+     "excerpt": "Flows buttons are for sending Flows Messages as templates. Templates are limited to one Flows button. Syntax Properties Placeholder Description Example Value Button label text. 25 characters maximum. Sign up Unique…",
+     "keywords": ["navigate", "data_exchange", "screen", "flow", "first", "flow_json_first_screen", "predefine", "provided"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/templates/sending-template-messages",
+   "title": "Sending Template Messages",
+   "description": "It is only possible to send Templates with Active status. A message template status can change automatically from Active to Paused or Disabled based on feedback from customers. See Template Statuses.",
+   "sections": [
+    {
+     "id": "resources/templates/sending-template-messages",
+     "heading": "Sending Template Messages",
+     "url": "https://docs.360dialog.com/docs/resources/templates/sending-template-messages",
+     "excerpt": "It is only possible to send Templates with Active status. A message template status can change automatically from Active to Paused or Disabled based on feedback from customers. See Template Statuses. Currently, it is…",
+     "keywords": ["media", "interactive", "location", "types", "directly", "text", "authentication", "beyond"]
+    },
+    {
+     "id": "resources/templates/sending-template-messages#api-reference",
+     "heading": "API Reference",
+     "url": "https://docs.360dialog.com/docs/resources/templates/sending-template-messages#api-reference",
+     "endpoint": "POST https://waba-v2.360dialog.io/messages",
+     "excerpt": "POST https://waba-v2.360dialog.io/messages Request Body. Name Type Description to * string Recipient wa_id type * string Message type language * string Template language policy * string Delivery policy code * string…",
+     "keywords": ["wamid", "prefixed", "listed", "successful", "identifier", "messaging_product", "track", "includes"]
+    },
+    {
+     "id": "resources/templates/sending-template-messages#delivery-sequence-of-multiple-messages",
+     "heading": "Delivery Sequence of Multiple Messages",
+     "url": "https://docs.360dialog.com/docs/resources/templates/sending-template-messages#delivery-sequence-of-multiple-messages",
+     "excerpt": "When sending a series of messages, the order in which messages are delivered is not guaranteed to match the order of API requests. To ensure the sequence of message delivery, confirm receipt of a delivered status in a…",
+     "keywords": ["next", "events", "webhooks", "webhook"]
+    },
+    {
+     "id": "resources/templates/sending-template-messages#template-pacing",
+     "heading": "Template Pacing",
+     "url": "https://docs.360dialog.com/docs/resources/templates/sending-template-messages#template-pacing",
+     "excerpt": "Starting April 30, 2024, template pacing applies to both marketing and utility templates. For Marketing Templates campaigns with fewer recipients that do not reach their 'pace limit', their messages will not be…",
+     "keywords": ["held", "quality", "dropped", "feedback", "paused", "message_template_quality_update", "paced", "created"],
+     "codes": ["365", "132015", "135000"]
+    },
+    {
+     "id": "resources/templates/sending-template-messages#per-user-marketing-template-message-limits",
+     "heading": "Per-User Marketing Template Message Limits",
+     "url": "https://docs.360dialog.com/docs/resources/templates/sending-template-messages#per-user-marketing-template-message-limits",
+     "excerpt": "This limit is not active in these countries: European Economic Area, United Kingdom, Japan, South Korea. WhatsApp may limit the number of marketing template messages a person receives from any business in a given period…",
+     "keywords": ["error", "conversation", "applies", "code", "responds", "open", "ability", "less"],
+     "codes": ["131049"]
+    },
+    {
+     "id": "resources/templates/sending-template-messages#experiments",
+     "heading": "Experiments",
+     "url": "https://docs.360dialog.com/docs/resources/templates/sending-template-messages#experiments",
+     "excerpt": "Meta's ongoing experiment on the WhatsApp Business Platform is focused on evaluating how marketing messages impact consumer experience and engagement. As part of this experiment, approximately 1% of WhatsApp consumers…",
+     "keywords": ["experimentation", "charged", "guaranteed", "timeframe", "undelivered", "retrying", "unless", "long"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/templates/template-analytics",
+   "title": "Template Analytics",
+   "description": "What you can learn: how to enable analytics, how to interpret them, and how to query them via API for your business templates on the Meta WhatsApp Business platform.",
+   "sections": [
+    {
+     "id": "resources/templates/template-analytics",
+     "heading": "Template Analytics",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-analytics",
+     "excerpt": "What you can learn: how to enable analytics, how to interpret them, and how to query them via API for your business templates on the Meta WhatsApp Business platform.",
+     "keywords": []
+    },
+    {
+     "id": "resources/templates/template-analytics#why-template-analytics-matter",
+     "heading": "Why Template Analytics Matter",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-analytics#why-template-analytics-matter",
+     "excerpt": "Template analytics help you understand how your message templates are performing. You can use them to answer questions like: How many times was a template sent, delivered, or read? If your template includes URL buttons…",
+     "keywords": ["vpn", "regions", "conversion", "quick", "services", "restricted", "rate", "reply"]
+    },
+    {
+     "id": "resources/templates/template-analytics#limitations",
+     "heading": "Limitations",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-analytics#limitations",
+     "excerpt": "Button click analytics are only available for templates categorized as MARKETING or UTILITY. WABAs owned by or shared with Meta Business Accounts in the European Union, United Kingdom, or Japan, or that have a business…",
+     "keywords": ["offsite", "exclusively", "lite", "calling", "onboarded", "regions", "conversion", "countries"]
+    },
+    {
+     "id": "resources/templates/template-analytics#confirming-template-analytics",
+     "heading": "Enable template analytics",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-analytics#confirming-template-analytics",
+     "excerpt": "You must confirm template analytics on your WhatsApp Business Account before you can get template analytics. You can confirm template analytics using the WhatsApp Manager or the API.",
+     "keywords": []
+    },
+    {
+     "id": "resources/templates/template-analytics#via-api",
+     "heading": "Via API",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-analytics#via-api",
+     "excerpt": "POST. Request example: D360-API-KEY * string The phone number API Key. How to generate it here. Expected outcomes: Upon success, the API will respond with your WhatsApp Business Account ID. For example: For more error…",
+     "keywords": ["codes", "refer", "official", "documentation", "meta"]
+    },
+    {
+     "id": "resources/templates/template-analytics#template-analytics-parameters",
+     "heading": "Get Template Analytics via API",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-analytics#template-analytics-parameters",
+     "excerpt": "Data is reported with daily granularity in UTC time by default, or in the configured timezone of your WhatsApp Business Account (WABA). The underlying metrics are based only on business-initiated template messages (sent…",
+     "keywords": ["enabled", "retrieve", "cloud", "endpoint", "marketing", "request", "templates", "example"]
+    },
+    {
+     "id": "resources/templates/template-analytics#template-analytics-parameters-1",
+     "heading": "Template Analytics Parameters",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-analytics#template-analytics-parameters-1",
+     "excerpt": "Here’s how to use the parameters: Name Description Example Value start The start time for the date range you are retrieving analytics for. Can be represented as either a unix timestamp integer or a date string in the…",
+     "keywords": ["lite", "utc", "metrics", "cost", "granularity", "daily", "yyyy", "retrieve"]
+    },
+    {
+     "id": "resources/templates/template-analytics#how-to-use-waba-timezone",
+     "heading": "How to use WABA Timezone",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-analytics#how-to-use-waba-timezone",
+     "excerpt": "Display data in the WABA’s configured timezone by passing in the use_waba_timezone param with a value of true. Example.",
+     "keywords": []
+    },
+    {
+     "id": "resources/templates/template-analytics#disable-template-analytics",
+     "heading": "Disable template analytics",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-analytics#disable-template-analytics",
+     "excerpt": "To disable button click tracking for a specific template, set the cta_url_link_tracking_opted_out field to true. Here is the explanation when this might be useful.",
+     "keywords": []
+    },
+    {
+     "id": "resources/templates/template-analytics#via-api-using-query-param",
+     "heading": "Via API using query param",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-analytics#via-api-using-query-param",
+     "excerpt": "POST. Request example:",
+     "keywords": []
+    },
+    {
+     "id": "resources/templates/template-analytics#via-api-using-request-body",
+     "heading": "Via API using request body",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-analytics#via-api-using-request-body",
+     "excerpt": "Request example: Name Type Description D360-API-KEY * string The phone number API Key. How to generate it here. external_id * string External id (can be fetched with the get WABA templates request) Expected outcome…",
+     "keywords": ["excerpt", "success", "respond", "parameters", "category", "response", "template"]
+    },
+    {
+     "id": "resources/templates/template-analytics#faq",
+     "heading": "FAQ",
+     "url": "https://docs.360dialog.com/docs/resources/templates/template-analytics#faq",
+     "excerpt": "Can I get hourly granularity? No — only daily granularity is available. What is the maximum number of template IDs I can query at once? Up to 10 template IDs per request. Can I measure ROI/ROAS of my campaigns? Yes, but…",
+     "keywords": ["rate", "attribute", "revenues", "sendouts", "source", "delivery", "campaign", "combine"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/templates/coupon-code-templates",
+   "title": "Coupon Code Templates",
+   "description": "",
+   "sections": [
+    {
+     "id": "resources/templates/coupon-code-templates",
+     "heading": "Coupon Code Templates",
+     "url": "https://docs.360dialog.com/docs/resources/templates/coupon-code-templates",
+     "excerpt": "Coupon Code Templates are only available while using Cloud API. Coupon code templates are marketing templates that display a single copy code button. When tapped, the code is copied to the customer's clipboard.",
+     "keywords": []
+    },
+    {
+     "id": "resources/templates/coupon-code-templates#limitations",
+     "heading": "Limitations",
+     "url": "https://docs.360dialog.com/docs/resources/templates/coupon-code-templates#limitations",
+     "excerpt": "Coupon code templates are currently not supported by the WhatsApp Web Client. Codes are limited to 15 characters. Button text cannot be customized. Templates are limited to one copy code button.",
+     "keywords": []
+    },
+    {
+     "id": "resources/templates/coupon-code-templates#creating-coupon-code-templates",
+     "heading": "Template Creation",
+     "url": "https://docs.360dialog.com/docs/resources/templates/coupon-code-templates#creating-coupon-code-templates",
+     "endpoint": "POST [base-url]/v1/configs/templates",
+     "excerpt": "POST [base-url]/v1/configs/templates Headers. Name Type Description D360-API-KEY string Properties. Placeholder Description Example Value \\ String Required. Template name. Maximum 512 characters. fall2023_promotion \\…",
+     "keywords": ["coupon", "enum", "code", "copied", "en_us", "locale", "off", "tapped"]
+    },
+    {
+     "id": "resources/templates/coupon-code-templates#sending-coupon-templates",
+     "heading": "Sending Coupon Templates",
+     "url": "https://docs.360dialog.com/docs/resources/templates/coupon-code-templates#sending-coupon-templates",
+     "endpoint": "POST https://waba-v2.360dialog.io/messages",
+     "excerpt": "POST https://waba-v2.360dialog.io/messages It is only possible to send Templates with an Active status. A message template's status can change automatically from Active to Paused or Disabled based on feedback from…",
+     "keywords": ["required", "string", "appear", "button", "becoming", "coupon_code_fall2023_25off", "indexed", "buttons"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/templates/limited-time-offer-templates",
+   "title": "Limited-Time Offer Templates",
+   "description": "",
+   "sections": [
+    {
+     "id": "resources/templates/limited-time-offer-templates",
+     "heading": "Limited-Time Offer Templates",
+     "url": "https://docs.360dialog.com/docs/resources/templates/limited-time-offer-templates",
+     "excerpt": "Limited-Time Offer Templates are only available while using Cloud API. Limited-time offer templates allow you to display expiration dates and running countdown timers for offer codes in template messages, making it easy…",
+     "keywords": ["bound", "drive", "communicate", "engagement", "offers", "customer"]
+    },
+    {
+     "id": "resources/templates/limited-time-offer-templates#limitations",
+     "heading": "Limitations",
+     "url": "https://docs.360dialog.com/docs/resources/templates/limited-time-offer-templates#limitations",
+     "excerpt": "Only templates categorized as MARKETING are supported. Footer components are not supported. Users who view a limited-time offer template message using that WhatsApp web app or desktop app will not see the offer, but…",
+     "keywords": ["indicating", "client", "instead", "received"]
+    },
+    {
+     "id": "resources/templates/limited-time-offer-templates#creating-coupon-code-templates",
+     "heading": "Template Creation",
+     "url": "https://docs.360dialog.com/docs/resources/templates/limited-time-offer-templates#creating-coupon-code-templates",
+     "endpoint": "POST https://waba-v2.360dialog.io/v1/configs/templates",
+     "excerpt": "POST https://waba-v2.360dialog.io/v1/configs/templates Headers. Name Type Description D360-API-KEY string Once your template is approved, you can use Cloud API to send it in a template message. Post Body. Properties.…",
+     "keywords": ["offer", "maximum", "required", "expiration", "component", "code", "variable", "array"],
+     "codes": ["512", "600", "2000"]
+    },
+    {
+     "id": "resources/templates/limited-time-offer-templates#sending-coupon-templates",
+     "heading": "Sending Coupon Templates",
+     "url": "https://docs.360dialog.com/docs/resources/templates/limited-time-offer-templates#sending-coupon-templates",
+     "endpoint": "POST https://waba-v2.360dialog.io/messages",
+     "excerpt": "POST https://waba-v2.360dialog.io/messages Post Body. Properties. Placeholder Description Example Value \\ Array of objects Required if template body text uses variables. Body text variable values. Define each variable…",
+     "keywords": ["offer", "string", "code", "button", "copy", "expiration", "url", "caribe25"],
+     "codes": ["2000"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/marketing-messages",
+   "title": "Marketing Messages",
+   "description": "Drive higher ROI with optimized marketing messages with Marketing Messages API (MM API)",
+   "sections": [
+    {
+     "id": "resources/marketing-messages",
+     "heading": "Marketing Messages",
+     "url": "https://docs.360dialog.com/docs/resources/marketing-messages",
+     "excerpt": "Drive higher ROI with optimized marketing messages with Marketing Messages API (MM API) Marketing templates are used by businesses to send marketing messages related to the business and/or its products/services. These…",
+     "keywords": ["enjoy", "app", "click", "thank", "cloud", "sales", "off", "benefits"],
+     "codes": ["2027"]
+    },
+    {
+     "id": "resources/marketing-messages#about-mm-lite-api",
+     "heading": "About Marketing Messages API (MM API)",
+     "url": "https://docs.360dialog.com/docs/resources/marketing-messages#about-mm-lite-api",
+     "excerpt": "MM API is an optimized version of WhatsApp’s marketing channel. It improves delivery performance and provides richer marketing metrics with minimal changes: Keep using your existing templates and Cloud API setup.",
+     "keywords": []
+    },
+    {
+     "id": "resources/marketing-messages#why-use-mm-lite",
+     "heading": "Why use MM API?",
+     "url": "https://docs.360dialog.com/docs/resources/marketing-messages#why-use-mm-lite",
+     "excerpt": "Optimized delivery - equal or better delivery rates than Cloud API. Minimal changes - no template changes; just update the endpoint and configure the webhook for metrics. Lower delivery risk - fewer undelivered messages…",
+     "keywords": ["scales", "capi", "pixel", "enhanced", "large", "advanced", "optimization", "insights"]
+    },
+    {
+     "id": "resources/marketing-messages#who-benefits-most",
+     "heading": "Who benefits most?",
+     "url": "https://docs.360dialog.com/docs/resources/marketing-messages#who-benefits-most",
+     "excerpt": "Partners offering a superior WhatsApp marketing solution. Businesses running high-volume, performance-driven campaigns.",
+     "keywords": []
+    },
+    {
+     "id": "resources/marketing-messages#availability-and-limitations-policy-regional",
+     "heading": "Availability & limitations (policy / regional):",
+     "url": "https://docs.360dialog.com/docs/resources/marketing-messages#availability-and-limitations-policy-regional",
+     "excerpt": "Russia, EEA, UK, Japan, South Korea: potential limits on delivery optimizations, clicks & optimization metrics. Not available (end-users) in: United States, Cuba, Iran, North Korea, Syria, and sanctioned regions in…",
+     "keywords": ["crimea", "donetsk", "luhansk", "ukraine", "refer", "official", "details", "documentation"]
+    },
+    {
+     "id": "resources/marketing-messages#product-comparison",
+     "heading": "Product comparison",
+     "url": "https://docs.360dialog.com/docs/resources/marketing-messages#product-comparison",
+     "excerpt": "Feature Cloud API MM API Delivery Optimization Not supported Equal or better delivery rates TTL for Marketing Messages Not supported Supported (exclusive) Risk of Delivery Restrictions Baseline Lower risk of flagging…",
+     "keywords": ["identical", "basic", "performance", "gif", "gifs", "mp4", "auth", "capi"]
+    },
+    {
+     "id": "resources/marketing-messages#changelogs",
+     "heading": "Changelogs",
+     "url": "https://docs.360dialog.com/docs/resources/marketing-messages#changelogs",
+     "excerpt": "You can monitor changes and updates here:",
+     "keywords": []
+    },
+    {
+     "id": "resources/marketing-messages#tappable-headers",
+     "heading": "Tappable Headers",
+     "url": "https://docs.360dialog.com/docs/resources/marketing-messages#tappable-headers",
+     "excerpt": "Starting October 2025, all marketing templates have tappable headers by default. In addition to the *CTA button* of the template, message recipients can now open the link by tapping on the *image header*. Click here to…",
+     "keywords": ["text", "ctr", "provided", "experiments", "thumbnail", "formats", "static", "dynamic"]
+    },
+    {
+     "id": "resources/marketing-messages#faq",
+     "heading": "FAQ",
+     "url": "https://docs.360dialog.com/docs/resources/marketing-messages#faq",
+     "excerpt": "Why is delivery better on the Marketing Messages API? Meta applies delivery optimization. It analyzes phone numbers with high delivery potential, resulting in smarter targeting and better delivery performance for…",
+     "keywords": ["sar", "rbi", "access", "accredited", "audit", "audited", "authority", "cert"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/utility-messages",
+   "title": "Utility Messages",
+   "description": "Learn what utility messages are, and how they can be used to enhance user experiences.",
+   "sections": [
+    {
+     "id": "resources/utility-messages",
+     "heading": "Utility Messages",
+     "url": "https://docs.360dialog.com/docs/resources/utility-messages",
+     "excerpt": "Learn what utility messages are, and how they can be used to enhance user experiences. Utility messages are typically sent in response to a user action or request, such as an order confirmation or update. They must…",
+     "keywords": ["optional", "types", "relate", "specificity", "specifying", "supported", "approve", "body"]
+    },
+    {
+     "id": "resources/utility-messages#benefits",
+     "heading": "Benefits",
+     "url": "https://docs.360dialog.com/docs/resources/utility-messages#benefits",
+     "excerpt": "Utility messages are preferred over marketing messages for: Lower costs. Utility messages cost less to send than marketing messages. Effective October 1, 2026, Meta charges for Utility templates sent inside an open…",
+     "keywords": ["free", "allowance", "window", "service", "monthly", "billed", "applies", "hour"]
+    },
+    {
+     "id": "resources/utility-messages#guidelines",
+     "heading": "Guidelines",
+     "url": "https://docs.360dialog.com/docs/resources/utility-messages#guidelines",
+     "excerpt": "Guidelines below should be followed when attempting to create a utility template. For a utility template to be deemed essential or critical to the user, it must reflect one of the use cases below and must also be…",
+     "keywords": ["promotional", "persuasive", "classified", "intent", "mix", "marketing", "containing", "non"]
+    },
+    {
+     "id": "resources/utility-messages#examples",
+     "heading": "Examples",
+     "url": "https://docs.360dialog.com/docs/resources/utility-messages#examples",
+     "excerpt": "Below are common and valid utility template examples. Message Objective Business Goal Example Templates Opt-In Management on WhatsApp Confirm opt-in for receiving messages on WhatsApp as a follow-up to opt-in collected…",
+     "keywords": ["order", "thank", "click", "feedback", "refund", "package", "sell", "upsell"]
+    },
+    {
+     "id": "resources/utility-messages#use-cases",
+     "heading": "Use Cases",
+     "url": "https://docs.360dialog.com/docs/resources/utility-messages#use-cases",
+     "excerpt": "Below is a full list of utility template use cases. A utility template must meet one of the use cases to be considered a valid utility template. Use Case Category Use Case Public Safety Severe weather There is a…",
+     "keywords": ["date", "product", "warranty", "disruption", "protection", "regulatory", "compliance", "health"],
+     "codes": ["1234"]
+    },
+    {
+     "id": "resources/utility-messages#appeal-re-categorization",
+     "heading": "Appeal Re-Categorization",
+     "url": "https://docs.360dialog.com/docs/resources/utility-messages#appeal-re-categorization",
+     "excerpt": "Utility templates have strict content requirements, particularly around marketing material. If you attempt to create or update a utility template with marketing material, the template will automatically be…",
+     "keywords": ["categorize", "appealed", "decision", "categorized", "home", "support", "meta", "business"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/authentication-messages",
+   "title": "Authentication Messages",
+   "description": "Learn how authentication messages are used in the WhatsApp Business Platform.",
+   "sections": [
+    {
+     "id": "resources/authentication-messages",
+     "heading": "Authentication Messages",
+     "url": "https://docs.360dialog.com/docs/resources/authentication-messages",
+     "excerpt": "Learn how authentication messages are used in the WhatsApp Business Platform. Authentication messages are templates that enable businesses to authenticate users with one-time passcodes (usually 4-8 digit alphanumeric…",
+     "keywords": ["verification", "code", "codes", "passwords", "challenges", "recovery", "expires", "integrity"]
+    },
+    {
+     "id": "resources/authentication-messages#authentication-template-requirements",
+     "heading": "Requirements",
+     "url": "https://docs.360dialog.com/docs/resources/authentication-messages#authentication-template-requirements",
+     "excerpt": "To access Authentication Message templates, businesses must satisfy the following two requirements: Complete a Scaling Path: business need to successfully complete one of Meta’s scaling paths, such as Meta Business…",
+     "keywords": ["tap", "security", "code", "preset", "button", "optional", "verification", "fixed"]
+    },
+    {
+     "id": "resources/authentication-messages#buttons",
+     "heading": "Buttons",
+     "url": "https://docs.360dialog.com/docs/resources/authentication-messages#buttons",
+     "excerpt": "Authentication templates must include either a copy code or one-tap autofill button. Buttons behave differently when tapped by a user: A copy code button copies the one-time password or code to the user's clipboard. The…",
+     "keywords": ["app", "handshake", "hash", "signing", "best", "clear", "offer", "captured"]
+    },
+    {
+     "id": "resources/authentication-messages#time-to-live",
+     "heading": "Time-To-Live",
+     "url": "https://docs.360dialog.com/docs/resources/authentication-messages#time-to-live",
+     "excerpt": "If Meta is unable to deliver a message to a WhatsApp user, they will continue attempting to deliver the message for a period of time known as a time-to-live. By default, messages have a time-to-live of 24 hours, but…",
+     "keywords": ["authentication", "message_send_ttl_seconds", "password", "code", "exceeds", "override", "drop", "property"],
+     "codes": ["600"]
+    },
+    {
+     "id": "resources/authentication-messages#creating-authentication-templates",
+     "heading": "Creating Authentication Templates",
+     "url": "https://docs.360dialog.com/docs/resources/authentication-messages#creating-authentication-templates",
+     "excerpt": "Use the create template endpoint and assemble the authentication components in the request: The base-url should be https://waba-v2.360dialog.io The components value in the request must be an array of objects that…",
+     "keywords": ["component", "tap", "button", "single", "autofill", "code", "copy", "sample"]
+    },
+    {
+     "id": "resources/authentication-messages#sending-authentication-templates",
+     "heading": "Sending Authentication Templates",
+     "url": "https://docs.360dialog.com/docs/resources/authentication-messages#sending-authentication-templates",
+     "endpoint": "POST https://waba-v2.360dialog.io/messages",
+     "excerpt": "POST https://waba-v2.360dialog.io/messages Request Body. Name Type Description name String type String Message type to String Recipient wa_id messaging_product String Required only for Cloud API. Messaging service used…",
+     "keywords": ["password", "code", "language", "sample", "customer_phone_number", "fpnynp", "template_language_code", "template_name"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/resources/authentication-messages/copy-code-authentication-templates",
+   "title": "Copy Code Authentication Templates",
+   "description": "Copy code authentication templates allow you to send a one-time password or code along with a copy code button to your users.",
+   "sections": [
+    {
+     "id": "resources/authentication-messages/copy-code-authentication-templates",
+     "heading": "Copy Code Authentication Templates",
+     "url": "https://docs.360dialog.com/docs/resources/authentication-messages/copy-code-authentication-templates",
+     "excerpt": "Copy code authentication templates allow you to send a one-time password or code along with a copy code button to your users. When a WhatsApp user taps the copy code button, it copies the password or code to the…",
+     "keywords": ["optional", "app", "security", "consist", "paste", "preset", "require", "switch"]
+    },
+    {
+     "id": "resources/authentication-messages/copy-code-authentication-templates#template-creation",
+     "heading": "Template Creation",
+     "url": "https://docs.360dialog.com/docs/resources/authentication-messages/copy-code-authentication-templates#template-creation",
+     "endpoint": "POST [base-url]/v1/configs/templates",
+     "excerpt": "You can use the WABA API to create copy code authentication templates. Alternatively, users can also create it using WhatsApp Manager. Use the create template endpoint and assemble the components in the request: The…",
+     "keywords": ["string", "optional", "button", "characters", "minutes", "name", "language", "message"],
+     "codes": ["512", "1024"]
+    },
+    {
+     "id": "resources/authentication-messages/copy-code-authentication-templates#sending-zero-tap-authentication-template-messages",
+     "heading": "Sending Copy Code Authentication Template Messages",
+     "url": "https://docs.360dialog.com/docs/resources/authentication-messages/copy-code-authentication-templates#sending-zero-tap-authentication-template-messages",
+     "excerpt": "See our Authentication Templates documentation to learn how to send it to customers.",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/messaging/overview",
+   "title": "Overview",
+   "description": "This documentation describes how to send messages using the WhatsApp Business Platform.",
+   "sections": [
+    {
+     "id": "messaging/overview",
+     "heading": "Overview",
+     "url": "https://docs.360dialog.com/docs/messaging/overview",
+     "excerpt": "This documentation describes how to send messages using the WhatsApp Business Platform.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/overview#whatsapp-api",
+     "heading": "WhatsApp API",
+     "url": "https://docs.360dialog.com/docs/messaging/overview#whatsapp-api",
+     "excerpt": "The 360dialog WhastApp API enables businesses to send WhatsApp messages programmatically using the WhatsApp Business Platform. Messages are sent via HTTPS requests to the 360dialog API, which communicates directly with…",
+     "keywords": ["reference", "initiated", "infrastructure", "endpoints", "conversations", "found", "supports", "messaging"]
+    },
+    {
+     "id": "messaging/overview#message-types",
+     "heading": "Message Types",
+     "url": "https://docs.360dialog.com/docs/messaging/overview#message-types",
+     "excerpt": "The WhatsApp API supports sending different types of messages, each requiring a specific JSON request body. All messages below are free-form and can only be sent within the customer service window. To send a message…",
+     "keywords": ["outside", "initiated", "conversation", "template"]
+    },
+    {
+     "id": "messaging/overview#customer-service-windows",
+     "heading": "Customer service windows",
+     "url": "https://docs.360dialog.com/docs/messaging/overview#customer-service-windows",
+     "excerpt": "When a WhatsApp user sends a message or places a call, a 24-hour timer called a customer service window starts. If a window is already active, the timer refreshes. While a customer service window is open, any type of…",
+     "keywords": ["sent", "opted", "communication", "messages", "allowed", "outside", "template", "users"]
+    },
+    {
+     "id": "messaging/overview#base-url",
+     "heading": "Base URL",
+     "url": "https://docs.360dialog.com/docs/messaging/overview#base-url",
+     "excerpt": "The default base URL for the Cloud API and MMAPI is https://waba-v2.360dialog.io",
+     "keywords": []
+    },
+    {
+     "id": "messaging/overview#messages-endpoint",
+     "heading": "Messages Endpoint",
+     "url": "https://docs.360dialog.com/docs/messaging/overview#messages-endpoint",
+     "endpoint": "POST https://waba-v2.360dialog.io/messages",
+     "excerpt": "POST https://waba-v2.360dialog.io/messages To send any type of message using the WhatsApp API, use the messages endpoint. Messages.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/overview#message-templates",
+     "heading": "Message Templates",
+     "url": "https://docs.360dialog.com/docs/messaging/overview#message-templates",
+     "excerpt": "Refer to the seperate section about Message Templates, which includes the steps required to get your Templates approved, and the process for creating and deleting them. We strongly advise uploading media intended to use…",
+     "keywords": ["template", "field", "characters", "limited", "hello_world", "regards", "limit", "translated"],
+     "codes": ["250", "512", "1024"]
+    },
+    {
+     "id": "messaging/overview#bulk-messaging",
+     "heading": "Bulk Messaging",
+     "url": "https://docs.360dialog.com/docs/messaging/overview#bulk-messaging",
+     "excerpt": "There are two options for sending messages in bulk: Use an Integration Partner Many Integration Partner applications provide built-in bulk messaging capabilities that allow template messages to be sent to multiple…",
+     "keywords": ["development", "custom", "contacts", "solution", "resources", "develop", "list", "additional"]
+    },
+    {
+     "id": "messaging/overview#receiving-messages",
+     "heading": "Receiving Messages",
+     "url": "https://docs.360dialog.com/docs/messaging/overview#receiving-messages",
+     "excerpt": "Messages on the WhatsApp Business Platform are delivered using webhooks. Through these webhooks, both incoming messages from users and message status notifications are sent in real time. If a webhook request fails or…",
+     "keywords": ["reception", "increasing", "reliable", "retries", "succeeds", "mechanism", "tracking", "delays"]
+    },
+    {
+     "id": "messaging/overview#typing-indicators",
+     "heading": "Typing indicators",
+     "url": "https://docs.360dialog.com/docs/messaging/overview#typing-indicators",
+     "excerpt": "When a message webhook indicates a message received, businesses can use the message.id value to mark the message as read and display a typing indicator. This lets the WhatsApp user know that a response is being…",
+     "keywords": ["displaying", "prepared", "few", "seconds", "take", "recommended", "send"]
+    },
+    {
+     "id": "messaging/overview#opt-in",
+     "heading": "Opt-In",
+     "url": "https://docs.360dialog.com/docs/messaging/overview#opt-in",
+     "excerpt": "Businesses are required to obtain opt-in before messaging people on WhatsApp. \\ Read more about obtaining otp-in: Opt In.",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/messaging/overview/opt-in",
+   "title": "Opt In",
+   "description": "This page describes opt-in requirements, opt-in methods and opt-in best practices.",
+   "sections": [
+    {
+     "id": "messaging/overview/opt-in",
+     "heading": "Opt In",
+     "url": "https://docs.360dialog.com/docs/messaging/overview/opt-in",
+     "excerpt": "This page describes opt-in requirements, opt-in methods and opt-in best practices.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/overview/opt-in#overview",
+     "heading": "Overview",
+     "url": "https://docs.360dialog.com/docs/messaging/overview/opt-in#overview",
+     "excerpt": "Businesses are required to obtain opt-in permission before initiating conversations with people on WhatsApp. Opt-in confirms that a person agrees to receive communications from a specific business. Collecting valid…",
+     "keywords": ["comply", "applicable", "policies", "regulations", "wishes", "responsibility", "laws", "confirming"]
+    },
+    {
+     "id": "messaging/overview/opt-in#opt-in-requirements",
+     "heading": "Opt-In Requirements",
+     "url": "https://docs.360dialog.com/docs/messaging/overview/opt-in#opt-in-requirements",
+     "excerpt": "Businesses must follow the below requirements when obtaining opt-in: Businesses must clearly state that a person is opting in to receive communication from the business. Businesses must clearly state the business’s name…",
+     "keywords": ["law", "comply", "applicable", "messages"]
+    },
+    {
+     "id": "messaging/overview/opt-in#opt-in-methods",
+     "heading": "Opt-in methods",
+     "url": "https://docs.360dialog.com/docs/messaging/overview/opt-in#opt-in-methods",
+     "excerpt": "It is up to businesses to determine the method of opt-in, that they have obtained opt-in in a manner that complies with laws applicable to their communications, and that they have otherwise provided notices and obtained…",
+     "keywords": ["forms", "consent", "interaction", "channels", "during", "gathered", "paper", "flows"]
+    },
+    {
+     "id": "messaging/overview/opt-in#opt-in-best-practices",
+     "heading": "Opt-in best practices",
+     "url": "https://docs.360dialog.com/docs/messaging/overview/opt-in#opt-in-best-practices",
+     "excerpt": "Businesses should continue to optimize for the user experience while obtaining opt-in. For example: Users should expect the messages they receive. Businesses can set this expectation by: Obtaining an opt-in that…",
+     "keywords": ["categories", "clear", "receiving", "encompasses", "honor", "intuitive", "mitigates", "rolling"]
+    },
+    {
+     "id": "messaging/overview/opt-in#maintaining-high-quality",
+     "heading": "Maintaining high quality",
+     "url": "https://docs.360dialog.com/docs/messaging/overview/opt-in#maintaining-high-quality",
+     "excerpt": "Driving high-quality chat threads between people and businesses is still a top priority. People can share feedback with WhatsApp or choose to stop receiving marketing messages from individual businesses. People can also…",
+     "keywords": ["reactively", "sustained", "flag", "systems", "develop", "evaluate", "report", "time"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/messaging/message-types",
+   "title": "Message Types",
+   "description": "This page describes the different free-form messages that can be sent during an open customer service window.",
+   "sections": [
+    {
+     "id": "messaging/message-types",
+     "heading": "Message Types",
+     "url": "https://docs.360dialog.com/docs/messaging/message-types",
+     "excerpt": "This page describes the different free-form messages that can be sent during an open customer service window. The WhatsApp API supports sending different types of messages, each requiring a specific JSON request body.…",
+     "keywords": ["audio", "display", "icon", "preview", "addresses", "caption", "document", "video"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/messaging/message-types/text",
+   "title": "Text",
+   "description": "This page describes text messages on the WhatsApp Business Platform.",
+   "sections": [
+    {
+     "id": "messaging/message-types/text",
+     "heading": "Text",
+     "url": "https://docs.360dialog.com/docs/messaging/message-types/text",
+     "excerpt": "This page describes text messages on the WhatsApp Business Platform. Text messages contain only a text body and an optional link preview.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/message-types/text#text-message-request",
+     "heading": "Text Message Request",
+     "url": "https://docs.360dialog.com/docs/messaging/message-types/text#text-message-request",
+     "endpoint": "POST https://waba-v2.360dialog.io/messages",
+     "excerpt": "Use the messages endpoint to send a text message to a WhatsApp user. POST https://waba-v2.360dialog.io/messages Headers Name Value Content-Type application/json Authorization D360-API-KEY Body Example Response",
+     "keywords": []
+    },
+    {
+     "id": "messaging/message-types/text#link-preview",
+     "heading": "Link preview",
+     "url": "https://docs.360dialog.com/docs/messaging/message-types/text#link-preview",
+     "excerpt": "The WhatsApp client can attempt to generate a preview for the first URL in the message body, provided it begins with http:// or https://. If multiple URLs are included, only the first will be rendered as a preview. If…",
+     "keywords": ["clickable", "retrieved", "omitted", "displayed", "instead"]
+    },
+    {
+     "id": "messaging/message-types/text#formatting",
+     "heading": "Formatting in Text Messages",
+     "url": "https://docs.360dialog.com/docs/messaging/message-types/text#formatting",
+     "excerpt": "WhatsApp allows some formatting in messages. To format all or part of a message, use these formatting symbols: Formatting Symbol Example Bold Asterisk (*) Your total is *$10.50*. *Italics* Underscore (_) Welcome to…",
+     "keywords": ["backticks", "strike", "tilde", "whatsapp_", "print", "world", "hello", "better"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/messaging/message-types/interactive",
+   "title": "Interactive",
+   "description": "This page describes interactive messages.",
+   "sections": [
+    {
+     "id": "messaging/message-types/interactive",
+     "heading": "Interactive",
+     "url": "https://docs.360dialog.com/docs/messaging/message-types/interactive",
+     "excerpt": "This page describes interactive messages. Free Form Message\\ Interactive messages can only be sent within 24 hours of receiving a message from a user. If no message is received within this period, a new conversation…",
+     "keywords": ["location", "selection", "buttons", "catalogs", "interacting", "inventory", "product", "menu"]
+    },
+    {
+     "id": "messaging/message-types/interactive#specifications",
+     "heading": "Specifications:",
+     "url": "https://docs.360dialog.com/docs/messaging/message-types/interactive#specifications",
+     "excerpt": "Interactive messages can be combined together in the same flow. Users cannot select more than one option at the same time from a list or button message, but they can go back and re-open a previous message. List or reply…",
+     "keywords": ["platforms", "compare", "ios", "android", "last", "try", "web", "sent"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/messaging/webhook",
+   "title": "Webhooks",
+   "description": "This documentation describes how to setup webhooks for the WhatsApp Business Platform.",
+   "sections": [
+    {
+     "id": "messaging/webhook",
+     "heading": "Webhooks",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook",
+     "excerpt": "This documentation describes how to setup webhooks for the WhatsApp Business Platform. Webhooks are a mechanism that allows one system to automatically send real-time data to another system when a specific event…",
+     "keywords": ["sends", "sent", "server", "notifications", "core", "detects", "instantly", "normal"]
+    },
+    {
+     "id": "messaging/webhook#webhook-delivery-behaviour",
+     "heading": "Webhook Delivery Behaviour",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook#webhook-delivery-behaviour",
+     "excerpt": "Webhook notifications are delivered in real time and must be acknowledged by the receiving server. A notification is considered successfully delivered when the Webhook URL returns an HTTP 200 OK response within 5…",
+     "keywords": ["failed", "production", "therefore", "delay", "failure", "queue", "treated", "backoff"]
+    },
+    {
+     "id": "messaging/webhook#webhook-performance-requirements",
+     "heading": "Webhook Performance Requirements",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook#webhook-performance-requirements",
+     "excerpt": "Webhook infrastructure must be sized according to messaging throughput. Sending a single outbound message can generate multiple callbacks, typically sent, delivered, and read events. Webhook servers should be able to…",
+     "keywords": ["second", "traffic", "latency", "process", "inbound", "approximately", "acknowledge", "exceed"],
+     "codes": ["200", "250", "300"]
+    },
+    {
+     "id": "messaging/webhook#message-statuses",
+     "heading": "Message Statuses",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook#message-statuses",
+     "excerpt": "Message status updates are delivered through the statuses webhook object and reflect delivery progress between businesses and WhatsApp users. Status Description sent Indicates the message was successfully sent from Meta…",
+     "keywords": ["equivalent", "device", "checkmarks", "played", "blue", "user", "checkmark", "microphone"]
+    },
+    {
+     "id": "messaging/webhook#marking-messages-as-read",
+     "heading": "Marking Messages as Read",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook#marking-messages-as-read",
+     "endpoint": "POST /messages",
+     "excerpt": "To mark a message as read, send a request using the message ID received in the inbound webhook notification. POST /messages Headers Name Value Content-Type application/json Authorization D360-API-KEY Body Example…",
+     "keywords": ["response"]
+    },
+    {
+     "id": "messaging/webhook#webhook-url-configuration",
+     "heading": "Webhook URL Configuration",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook#webhook-url-configuration",
+     "excerpt": "The Webhook URL defines where event notifications are delivered. It only needs to be configured once but can be updated or removed at any time in the 360dialog Hub UI or using the API. Webhooks can be configured at two…",
+     "keywords": ["domain", "level", "examples", "ports", "explicit", "levels", "underscores", "validation"]
+    },
+    {
+     "id": "messaging/webhook#webhook-delivery-priority",
+     "heading": "Webhook Delivery Priority",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook#webhook-delivery-priority",
+     "excerpt": "Callback delivery follows this priority order: Phone Number Webhook – Primary and recommended configuration. Receives webhook notifications only for events related to that specific number. WABA Webhook – Used if no…",
+     "keywords": ["responses", "callbacks", "exists", "empty", "return", "configured", "associated", "numbers"]
+    },
+    {
+     "id": "messaging/webhook#set-webhook-url-with-basic-auth",
+     "heading": "Set Webhook URL with Basic Auth",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook#set-webhook-url-with-basic-auth",
+     "excerpt": "If the webhook URL should be authorized by user, USER and PASS should be provided in the header Authorization that contains Basic base64(USER:PASS). Request body example for USER=testuser and PASS=testpass",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference",
+   "title": "Webhook Reference",
+   "description": "This page describes webhooks events / notifications.",
+   "sections": [
+    {
+     "id": "messaging/webhook/webhook-reference",
+     "heading": "Webhook Reference",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference",
+     "excerpt": "This page describes webhooks events / notifications.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#messaging-webhooks-associated-with-messaging-api",
+     "heading": "Messaging Webhooks (associated with Messaging API)",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#messaging-webhooks-associated-with-messaging-api",
+     "excerpt": "After the webhook is set for the number, it will receive notifications about messaging events. These events are grouped and can be used for: Inbound Message Notifications: Use it to get a notification when a customer…",
+     "keywords": ["clicks", "information", "sends", "business", "delivery", "being", "status", "indicative"]
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#text-messages",
+     "heading": "Text Messages",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#text-messages",
+     "excerpt": "See Text Messages. The following is an example of a text message you received from a customer: Example Payload.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#reaction-messages",
+     "heading": "Reaction Messages",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#reaction-messages",
+     "excerpt": "See Reaction Messages. The following is an example of a reaction message you received from a customer. You will not receive this webbook if the message the customer is reacting to is more than 30 days old. Example…",
+     "keywords": ["phone_number", "timestamp", "message_id", "emoji", "phone_number_id", "reactions", "display_phone_number", "metadata"]
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#media-messages",
+     "heading": "Media Messages",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#media-messages",
+     "excerpt": "See Media Messages. When a message with media is received, the WhatsApp Business Platform downloads the media. A notification is sent to the Webhook once the media is downloaded. The Webhook notification contains…",
+     "keywords": ["retrieve", "object", "identifies", "sticker", "find", "enables", "endpoints", "information"]
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#unknown-messages",
+     "heading": "Unknown Messages",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#unknown-messages",
+     "excerpt": "It's possible to receive an unknown message callback notification. For example, a customer could send you a message that's not supported, such as a disappearing message (in which case Meta notifies the that the message…",
+     "keywords": ["received", "payload", "type"]
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#location-messages",
+     "heading": "Location Messages",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#location-messages",
+     "excerpt": "See Location Messages. The following is an example of a location message you received from a customer: Example Payload.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#contacts-messages",
+     "heading": "Contacts Messages",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#contacts-messages",
+     "excerpt": "See Contacts Messages. The following is an example of a contact message you received from a customer: Example Payload.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#received-callback-from-a-quick-reply-button",
+     "heading": "Received Callback from a Quick Reply Button",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#received-callback-from-a-quick-reply-button",
+     "excerpt": "See Interactive Messages. When your customer clicks on a quick reply button in an interactive message template, a response is sent. Below is an example of the callback format. Example Payload.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#list-messages",
+     "heading": "Received Answer From List Message",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#list-messages",
+     "excerpt": "See Interactive Messages. The following webhook notification is received when a user clicks on an item from a list message you sent: Example Payload.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#reply-button",
+     "heading": "Received Answer to Reply Button",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#reply-button",
+     "excerpt": "See Interactive Messages. The following webhook notification is received when a user clicks on a reply button you sent: Example Payload. { \"object\": \"whatsapp_business_account\", \"entry\": [ { \"id\"…",
+     "keywords": ["phone_number_id", "button_reply", "timestamp", "title", "display_phone_number", "metadata", "phone_number", "whatsapp_business_account_id"]
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#received-message-triggered-by-click-to-whatsapp-a-ds",
+     "heading": "Received Message Triggered by Click to WhatsApp Ads",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#received-message-triggered-by-click-to-whatsapp-a-ds",
+     "excerpt": "You get the following webhook when a conversation is started after a user clicks an ad with a Click to WhatsApp’s call-to-action: Example Payload.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#product-inquiry-messages",
+     "heading": "Flow completed",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#product-inquiry-messages",
+     "excerpt": "When the user completes the flow, a message is sent to WhatsApp chat. You will receive that message through a webhook which you normally use to process chat messages from the user. Example Payload.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#request-message",
+     "heading": "Request_message",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#request-message",
+     "excerpt": "See Conversational Components. Example Payload.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#product-inquiry-messages-1",
+     "heading": "Product Inquiry Messages",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#product-inquiry-messages-1",
+     "excerpt": "A Product Inquiry Message is received when a customer asks for more information about a product. These can happen when: a customer replies to Single or Multi-Product Messages, or. a customer accesses a business's…",
+     "keywords": ["navigates", "looks", "catalog", "point", "clicks", "entry", "another", "details"]
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#order-messages",
+     "heading": "Order Messages",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#order-messages",
+     "excerpt": "See Order Details Template Messages. A webhooks notification for when a customer places an order looks like this: Example Payload.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#user-changed-number-notification",
+     "heading": "User Changed Number Notification",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#user-changed-number-notification",
+     "excerpt": "When a user changes their phone number on WhatsApp, you receive a system message notification: Example Payload.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#template-held-for-pacing",
+     "heading": "Template held for Pacing",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#template-held-for-pacing",
+     "excerpt": "Example Payload. Messages will have one of the following statuses which will be returned in each of the messages objects. \"message_status\":\"accepted\" : means the message was sent to the intended recipient.…",
+     "keywords": ["validated", "held_for_quality_assessment", "delayed", "dropped", "point", "either", "quality", "send"]
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#message-status-updates",
+     "heading": "Message Status Updates",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#message-status-updates",
+     "excerpt": "The Messaging webhook receives an event when the message is sent, delivered, and read. The order of these events may not reflect the actual timing of the message status. View the timestamp to determine the timing, if…",
+     "keywords": ["necessary"]
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#status--message-sent",
+     "heading": "Status: Message Sent",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#status--message-sent",
+     "excerpt": "The following notification is received when a business sends a message as part of a user-initiated conversation (if that conversation did not originate in a free entry point): Example Payload. The following notification…",
+     "keywords": ["originating", "points", "reply"]
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#status-message-delivered",
+     "heading": "Status: Message Delivered",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#status-message-delivered",
+     "excerpt": "The following notification is received when a business’ message is delivered and that message is part of a user-initiated conversation (if that conversation did not originate in a free entry point): Example Payload. The…",
+     "keywords": ["referral_conversion", "timestamp", "phone_number", "phone_number_id", "cbp", "conversation_id", "expiration_timestamp", "pricing_model"]
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#status--message-read",
+     "heading": "Status: Message Read",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#status--message-read",
+     "excerpt": "Example Payload.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#status--message-deleted",
+     "heading": "Status: Message Deleted",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#status--message-deleted",
+     "excerpt": "Currently, the Cloud API does not support webhook status updates for deleted messages. If a user deletes a message, you will receive a webhook with an error code for an unsupported message type: Example Payload. Please…",
+     "keywords": ["behaviors", "trigger"]
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#status--message-failed",
+     "heading": "Status: Message Failed",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#status--message-failed",
+     "excerpt": "Example Payload.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#status--message-undeliverable",
+     "heading": "Status: Message Undeliverable (Experiments)",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#status--message-undeliverable",
+     "excerpt": "See Experiments in Marketing Messages. Example Payload.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#coexistence-events",
+     "heading": "Coexistence Events",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#coexistence-events",
+     "excerpt": "The following webhook events are sent for numbers that are on both the WhatsApp Business app and the WhatsApp Business Platform (also known as WhatsApp Coexistence). All Coexistence events are delivered to the phone…",
+     "keywords": ["entry", "event", "envelope", "customer", "changes", "describes", "earlier", "four"]
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#history-webhook",
+     "heading": "History Event",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#history-webhook",
+     "excerpt": "The history webhook event is triggered when the business approves or declines chat-history sharing. It is sent to the phone number webhook URL once the sync runs. This event is sent once. Chat history sharing approved -…",
+     "keywords": ["arrives", "retain", "events", "hub", "declined", "resend", "large", "starts"],
+     "codes": ["200"]
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#smb-app-state-sync-webhook",
+     "heading": "SMB App State Sync Event",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#smb-app-state-sync-webhook",
+     "excerpt": "The smb_app_state_sync webhook provides updates about the business customer's contacts, including future additions or changes. It is sent to the phone number webhook URL after it is set. Example Payload.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#marketing-opt-outs-user-preferences",
+     "heading": "Marketing Opt-outs (user_preferences)",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#marketing-opt-outs-user-preferences",
+     "excerpt": "The user_preferences webhook reports when a WhatsApp user stops or resumes marketing messages from a business. It is delivered to the phone number webhook URL. In the event payload, read the preference from…",
+     "keywords": ["marketing_messages", "resume", "value", "stop", "entry", "category", "changes"]
+    },
+    {
+     "id": "messaging/webhook/webhook-reference#smb-message-echoes-webhook",
+     "heading": "SMB Message Echoes Event",
+     "url": "https://docs.360dialog.com/docs/messaging/webhook/webhook-reference#smb-message-echoes-webhook",
+     "excerpt": "The smb_message_echoes webhook captures new messages sent by the business customer using the WhatsApp Business app after onboarding. This event is sent to the phone number webhook URL. This webhook ensures that partners…",
+     "keywords": ["track", "structure", "real", "level", "example", "process", "payload", "time"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/messaging/media",
+   "title": "Media",
+   "description": "You can send messages containing audio, documents, images, stickers, or videos to your customers.",
+   "sections": [
+    {
+     "id": "messaging/media",
+     "heading": "Media",
+     "url": "https://docs.360dialog.com/docs/messaging/media",
+     "excerpt": "You can send messages containing audio, documents, images, stickers, or videos to your customers. When you send a message that includes media, you need to provide either the ID of the uploaded media or a link to the…",
+     "keywords": ["window", "service", "specify", "sticker", "customer", "document", "video", "image"]
+    },
+    {
+     "id": "messaging/media#media-ids-vs-media-links",
+     "heading": "Media IDs vs Media links",
+     "url": "https://docs.360dialog.com/docs/messaging/media#media-ids-vs-media-links",
+     "excerpt": "There are two ways to send media messages: IDs (recommended) - To use an ID, you must first upload the media to obtain the ID. Afterward, you can use media_id from the response to attach the media to your messages. By…",
+     "keywords": ["link", "file", "bucket", "heavy", "caching", "delays", "files", "aws"]
+    },
+    {
+     "id": "messaging/media#how-to-send-a-media-message",
+     "heading": "How to send a media message",
+     "url": "https://docs.360dialog.com/docs/messaging/media#how-to-send-a-media-message",
+     "endpoint": "POST https://waba-v2.360dialog.io/messages",
+     "excerpt": "POST https://waba-v2.360dialog.io/messages Request Body. Name Type Description recipient_type string individual SPECIFIC PARAMETERS String type string to string wa_id of the contact you want to message Example: Sending…",
+     "keywords": ["cache", "asset", "control", "modified", "cached", "last", "response", "etag"],
+     "codes": ["2025", "604800"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/messaging/health-status",
+   "title": "Health Status",
+   "description": "The Health Messaging Status feature enables you to monitor the status of the WhatsApp Business Account (WABA) and phone number within the Cloud API messaging system.",
+   "sections": [
+    {
+     "id": "messaging/health-status",
+     "heading": "Health Status",
+     "url": "https://docs.360dialog.com/docs/messaging/health-status",
+     "excerpt": "The Health Messaging Status feature enables you to monitor the status of the WhatsApp Business Account (WABA) and phone number within the Cloud API messaging system. By making the request to the /health_status endpoint…",
+     "keywords": ["statuses", "affecting", "condition", "identifying", "near", "might", "today", "available"]
+    },
+    {
+     "id": "messaging/health-status#api-reference",
+     "heading": "API Reference",
+     "url": "https://docs.360dialog.com/docs/messaging/health-status#api-reference",
+     "excerpt": "When you request the health_status field, the Messaging API automatically returns the status of both the phone number and WABA account in the same response. Currently, the API does not return the health status of…",
+     "keywords": ["templates", "message"]
+    },
+    {
+     "id": "messaging/health-status#health-status",
+     "heading": "Health Status",
+     "url": "https://docs.360dialog.com/docs/messaging/health-status#health-status",
+     "endpoint": "GET https://waba-v2.360dialog.io/health_status",
+     "excerpt": "GET https://waba-v2.360dialog.io/health_status Request Example: Name Type D360-API-KEY * string Expected Outcomes",
+     "keywords": []
+    },
+    {
+     "id": "messaging/health-status#messaging-health-status-2",
+     "heading": "Messaging Health Status Details",
+     "url": "https://docs.360dialog.com/docs/messaging/health-status#messaging-health-status-2",
+     "excerpt": "When you attempt to send a message, it involves several parts (nodes or entities), such as a WhatsApp Business Account (WABA), a business phone number, and sometimes a message template. Each node has a \"health status\"…",
+     "keywords": ["indicates", "meets", "requirements", "given", "included", "property", "assigned", "can_send_message"]
+    },
+    {
+     "id": "messaging/health-status#overall-status",
+     "heading": "Overall Status",
+     "url": "https://docs.360dialog.com/docs/messaging/health-status#overall-status",
+     "excerpt": "The overall health status property can_send_message will be set as follows: If one or more nodes are blocked, it will be set to BLOCKED. If no nodes are blocked, but one or more nodes are limited, it will be set to…",
+     "keywords": ["available", "response", "example"]
+    },
+    {
+     "id": "messaging/health-status#additional-info-property",
+     "heading": "Additional Info Property",
+     "url": "https://docs.360dialog.com/docs/messaging/health-status#additional-info-property",
+     "excerpt": "If a given node's can_send_message property is set to LIMITED, the additional_info property will be included, which provides additional context for the limitation. Example Limited Response This is an example response to…",
+     "keywords": ["because", "send", "display", "number", "limit", "approved", "name", "request"]
+    },
+    {
+     "id": "messaging/health-status#errors-property",
+     "heading": "Errors Property",
+     "url": "https://docs.360dialog.com/docs/messaging/health-status#errors-property",
+     "excerpt": "If a given node's can_send_message property is set to BLOCKED, the errors property will be included, which describes the reason for the status and a possible solution. Example Blocked Response. This is an example…",
+     "keywords": ["fetch", "introduce", "state", "soon", "ability", "becomes", "plan", "health"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/messaging/flows",
+   "title": "Flows",
+   "description": "WhatsApp Flows is a way to build structured interactions for business messaging. With Flows, businesses can define, configure, and customize messages with rich interactions that give customers more…",
+   "sections": [
+    {
+     "id": "messaging/flows",
+     "heading": "Flows",
+     "url": "https://docs.360dialog.com/docs/messaging/flows",
+     "excerpt": "WhatsApp Flows is a way to build structured interactions for business messaging. With Flows, businesses can define, configure, and customize messages with rich interactions that give customers more structure in the way…",
+     "keywords": ["screens", "products", "anything", "appointments", "browse", "comfortable", "else", "guiding"]
+    },
+    {
+     "id": "messaging/flows#how-does-it-work",
+     "heading": "How does it work?",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#how-does-it-work",
+     "excerpt": "Flows is a feature of the WhatsApp Business Platform that allows you to swiftly develop and deploy native, task-centric workflows on WhatsApp. This results in enhanced interactions between customers and businesses. With…",
+     "keywords": ["completion", "better", "improve", "end", "alternative", "journeys", "offs", "customize"]
+    },
+    {
+     "id": "messaging/flows#leveraging-flows",
+     "heading": "Leveraging Flows",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#leveraging-flows",
+     "excerpt": "Flows is built for form-based use cases. You can create Flows to achieve a range of tasks with your customers, including: Lead generation Appointment booking Registration, Sign up, and Sign in Customer support and…",
+     "keywords": ["unlock", "expand", "capabilities", "keep", "future", "updated", "continue", "many"]
+    },
+    {
+     "id": "messaging/flows#how-are-flows-configured-and-used",
+     "heading": "How are Flows configured and used?",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#how-are-flows-configured-and-used",
+     "excerpt": "Flows are linked from a CTA in a message. Flows are composed of: Screens: When tapping on the Flows CTA in a message, the user will access the initial screen of the Flow. The user can then interact with the Flow to move…",
+     "keywords": ["components", "input", "fields", "information", "dropdowns", "layouts", "pickers", "presented"]
+    },
+    {
+     "id": "messaging/flows#eligibility",
+     "heading": "Eligibility",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#eligibility",
+     "excerpt": "To be eligible to publish Flows, the business must be verified and have a messaging limit of 2,000 or above. See Messaging Limits.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/flows#manage-flows-through-the-whatsapp-manager",
+     "heading": "Manage Flows through the WhatsApp Manager",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#manage-flows-through-the-whatsapp-manager",
+     "excerpt": "You can set up Flows directly from the WhatsApp Manager UI. To access it, make sure you have admin rights to manage the account. The Flows editor can be found under the \"Account tools\" section under the main menu in…",
+     "keywords": ["explanations", "immersive", "come", "snippets", "together", "experiences", "builder", "find"]
+    },
+    {
+     "id": "messaging/flows#manage-flows-through-the-partner-api",
+     "heading": "Manage Flows through the Partner API",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#manage-flows-through-the-partner-api",
+     "excerpt": "Flows can also be crafted through our Partner API. If you are integrating with a Solution Provider, or wish to build the flow on top of the API, we have various endpoints to perform different operations to Flows.…",
+     "keywords": ["builder", "introduced", "alternatively", "interface", "reference", "book", "appointment", "creating"]
+    },
+    {
+     "id": "messaging/flows#setup-data-channel",
+     "heading": "Setup Data Channel",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#setup-data-channel",
+     "excerpt": "In order to later de- and encrypt data passed through WhatsApp Flows, every WhatsApp Business Account (WABA) requires a key pair, which needs to be signed for every phone number sending Flows within the WABA.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/flows#generating-a-key-pair",
+     "heading": "Generating a Key Pair",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#generating-a-key-pair",
+     "excerpt": "Generate a public and private RSA key pair by typing in the following command in the terminal/console within your operating system (Note: OpenSSL needs to be installed): The generates 2048-bit RSA key pair encrypted…",
+     "keywords": ["file", "accessed", "export", "password", "next", "provided"]
+    },
+    {
+     "id": "messaging/flows#signing-the-public-key",
+     "heading": "Signing the Public Key",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#signing-the-public-key",
+     "excerpt": "For every phone number sending Flows the public key needs to be signed. This will be done through our WhatsApp Business Platform endpoints. In Postman, when inputting the business public key as a parameter in the Body…",
+     "keywords": ["additionally", "urlencoded", "www", "begin", "copied", "ending", "full", "work"]
+    },
+    {
+     "id": "messaging/flows#set-business-public-key",
+     "heading": "Set Business Public Key",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#set-business-public-key",
+     "endpoint": "POST https://waba-v2.360dialog.io/whatsapp_business_encryption",
+     "excerpt": "POST https://waba-v2.360dialog.io/whatsapp_business_encryption Request Body. Name Type Description business_public_key * String 2048-bit RSA business public key generated.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/flows#get-business-public-key",
+     "heading": "Get Business Public Key",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#get-business-public-key",
+     "endpoint": "GET https://waba-v2.360dialog.io/whatsapp_business_encryption",
+     "excerpt": "GET https://waba-v2.360dialog.io/whatsapp_business_encryption",
+     "keywords": []
+    },
+    {
+     "id": "messaging/flows#set-up-data-channel-endpoint",
+     "heading": "Set up Data Channel Endpoint",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#set-up-data-channel-endpoint",
+     "excerpt": "When the Flow needs to exchange data with your backend systems, it will make an HTTP request to an endpoint, that you provide. This endpoint needs to be set up so that it can receive and process POST requests. With this…",
+     "keywords": ["encrypted", "string", "context", "encryption", "nfm_reply", "interactive", "end", "payload"],
+     "codes": ["128"]
+    },
+    {
+     "id": "messaging/flows#send-flow-as-message",
+     "heading": "Send Flow as Message",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#send-flow-as-message",
+     "excerpt": "Via WhatsApp Manager. The Flows Builder allows Flows to be sent directly via WhatsApp Manager. The functionality works only with phone numbers registered to Cloud API. Via API. You can send a Message with a Flow in a…",
+     "keywords": ["string", "object", "screen", "navigate", "flow_action", "value", "required", "mode"]
+    },
+    {
+     "id": "messaging/flows#templatemessages",
+     "heading": "Send Flow Template Message",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#templatemessages",
+     "excerpt": "You can send a template message with a WhatsApp Flow. Only published Flows can be sent this way. Use the new button type called FLOW. Use this type to specify the Flow to be sent with the template message. First you…",
+     "keywords": ["navigate", "sample", "unique", "flow_actionstring", "flow_idstring", "nagivate_screenstring", "request", "required"]
+    },
+    {
+     "id": "messaging/flows#receiving-flow-response",
+     "heading": "Receiving Flow Response",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#receiving-flow-response",
+     "excerpt": "Upon flow completion a response message will be sent to the WhatsApp chat. You will receive it in the same way as you receive all other messages from the user - via message webhook. response_json field will contain…",
+     "keywords": ["data", "specific", "payload", "example"]
+    },
+    {
+     "id": "messaging/flows#best-practices",
+     "heading": "Best Practices",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#best-practices",
+     "excerpt": "Here are some guidelines to optimize both the WhatsApp Flows user and developer experience.",
+     "keywords": []
+    },
+    {
+     "id": "messaging/flows#form-flows",
+     "heading": "Form Flows",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#form-flows",
+     "excerpt": "Feedback Form Flow. The Feedback Form Flow can be used to collect customer feedback for an experience that includes purchase and delivery of a product. It can also easily be modified to collect other kinds of customer…",
+     "keywords": ["screen", "action", "questions", "input", "payload", "satisfaction", "wrapper", "code"]
+    },
+    {
+     "id": "messaging/flows#testing",
+     "heading": "Testing",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#testing",
+     "excerpt": "Now that Flow development is complete, you should test it prior to publishing. To test the Flow before publishing you can: Use the interactive preview in the Meta Builder UI. Or. Send the Flow as a draft message using…",
+     "keywords": ["tested", "everything", "publish", "successfully", "form", "start", "feedback", "partner"]
+    },
+    {
+     "id": "messaging/flows#designing-your-flow",
+     "heading": "Designing your Flow",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#designing-your-flow",
+     "excerpt": "Call-to-Actions (CTAs). The CTA should always tell the user what will happen next or what task is being completed on each screen, for example Confirm booking. Capitalization. Use sentence case on screen titles…",
+     "keywords": ["screens", "complete", "users", "clarity", "login", "hand", "flows", "too"]
+    },
+    {
+     "id": "messaging/flows#explore",
+     "heading": "Explore",
+     "url": "https://docs.360dialog.com/docs/messaging/flows#explore",
+     "excerpt": "To know more about flows and its resources, refer to Meta's Official Developer documentation.",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/messaging-api/api-reference",
+   "title": "API Reference",
+   "description": "This page describes available endpoints, required authentication, request parameters, response formats, and error codes.",
+   "sections": [
+    {
+     "id": "messaging-api/api-reference",
+     "heading": "API Reference",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference",
+     "excerpt": "This page describes available endpoints, required authentication, request parameters, response formats, and error codes.",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/templates",
+   "title": "Templates",
+   "description": "Endpoints for managing WhatsApp message templates.",
+   "sections": [
+    {
+     "id": "messaging-api/api-reference/templates",
+     "heading": "Templates",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/templates",
+     "excerpt": "Endpoints for managing WhatsApp message templates.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/templates#get-message-template-library",
+     "heading": "Get Message Template Library",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/templates#get-message-template-library",
+     "endpoint": "GET /message_template_library",
+     "excerpt": "Retrieve message templates from the template library for a WABA.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/templates#list-message-templates",
+     "heading": "List Message Templates",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/templates#list-message-templates",
+     "endpoint": "GET /message_templates",
+     "excerpt": "Retrieve message templates. Returns paginated results with template details including status, category, components, and quality scores.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/templates#create-message-template",
+     "heading": "Create Message Template",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/templates#create-message-template",
+     "endpoint": "POST /message_templates",
+     "excerpt": "Create a new message template. Templates must be approved before they can be used to send messages. Supports cloning from the Meta Template Library.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/templates#delete-message-templates",
+     "heading": "Delete Message Templates",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/templates#delete-message-templates",
+     "endpoint": "DELETE /message_templates",
+     "excerpt": "Delete message templates. Can delete by name (all languages), by specific template ID, or by multiple template IDs.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/templates#archive-message-templates",
+     "heading": "Archive Message Templates",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/templates#archive-message-templates",
+     "endpoint": "POST /message_templates/archive",
+     "excerpt": "Archive one or more message templates for a WABA. Only approved or rejected templates can be archived. Archived templates are scheduled for deletion after 28 days.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/templates#unarchive-message-templates",
+     "heading": "Unarchive Message Templates",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/templates#unarchive-message-templates",
+     "endpoint": "POST /message_templates/unarchive",
+     "excerpt": "Unarchive one or more archived message templates for a WABA within the 28-day window. Restores templates to their previous status (defaults to APPROVED if no previous status is available). Resets the inactivity clock.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/templates#get-message-template-by-id",
+     "heading": "Get Message Template by ID",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/templates#get-message-template-by-id",
+     "endpoint": "GET /message_templates/{template_id}",
+     "excerpt": "Retrieve a specific message template by its ID with all available fields.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/templates#edit-message-template",
+     "heading": "Edit Message Template",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/templates#edit-message-template",
+     "endpoint": "POST /message_templates/{template_id}",
+     "excerpt": "Update an existing message template. Only approved or rejected templates can be edited.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/templates#compare-message-templates",
+     "heading": "Compare Message Templates",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/templates#compare-message-templates",
+     "endpoint": "GET /message_templates/{template_id}/compare",
+     "excerpt": "Compare two message templates by block rate, message send volume, and top block reason. Both templates must be in the same WhatsApp Business account and must have been sent at least 1,000 times in the specified…",
+     "keywords": ["lookback", "timeframe", "windows", "days", "limited"]
+    },
+    {
+     "id": "messaging-api/api-reference/templates#get-templates",
+     "heading": "Get Templates",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/templates#get-templates",
+     "endpoint": "GET /v1/configs/templates",
+     "excerpt": "Deprecated: use GET /message_templates instead.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/templates#create-template",
+     "heading": "Create Template",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/templates#create-template",
+     "endpoint": "POST /v1/configs/templates",
+     "excerpt": "Deprecated: use POST /message_templates instead.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/templates#delete-template",
+     "heading": "Delete Template",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/templates#delete-template",
+     "endpoint": "DELETE /v1/configs/templates/{template_name}",
+     "excerpt": "Deprecated: use DELETE /message_templates instead.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/templates#update-whatsapp-message-template",
+     "heading": "Update WhatsApp Message Template",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/templates#update-whatsapp-message-template",
+     "endpoint": "POST /v1/configs/templates/{whats_app_message_template_id}",
+     "excerpt": "Deprecated: use POST /message_templates/{template_id} instead.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/templates#compare-template",
+     "heading": "Compare Template",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/templates#compare-template",
+     "endpoint": "GET /{template_id}/compare",
+     "excerpt": "Deprecated: use GET /message_templates/:template_id/compare instead.",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/messages",
+   "title": "Messages",
+   "description": "Endpoints for sending and managing messages.",
+   "sections": [
+    {
+     "id": "messaging-api/api-reference/messages",
+     "heading": "Messages",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/messages",
+     "excerpt": "Endpoints for sending and managing messages.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/messages#send-message",
+     "heading": "Send Message",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/messages#send-message",
+     "endpoint": "POST /messages",
+     "excerpt": "Send a message via the messaging API. Supports text, media, and template messages with automatic routing to marketing messages endpoint when applicable. Supports MM API fallback mechanism, more info: .",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/messages#send-sample-message",
+     "heading": "Send Sample Message",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/messages#send-sample-message",
+     "endpoint": "POST /messages/sample",
+     "excerpt": "Submit a sample of a message and use case you plan to send via Direct Send, so Meta can classify it and generate a matching template. Upload 3-4 samples covering the message types and use cases you intend to send.",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/webhooks",
+   "title": "Webhooks",
+   "description": "Webhook endpoints for receiving events.",
+   "sections": [
+    {
+     "id": "messaging-api/api-reference/webhooks",
+     "heading": "Webhooks",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/webhooks",
+     "excerpt": "Webhook endpoints for receiving events.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/webhooks#get-multi-webhook-configuration",
+     "heading": "Get Multi-Webhook Configuration",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/webhooks#get-multi-webhook-configuration",
+     "endpoint": "GET /multi_webhook",
+     "excerpt": "Retrieves all configured additional webhooks including their names, URLs, and custom headers.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/webhooks#enable-disable-multi-webhook",
+     "heading": "Enable/Disable Multi-Webhook",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/webhooks#enable-disable-multi-webhook",
+     "endpoint": "POST /multi_webhook",
+     "excerpt": "Enable or disable the multi-webhook feature. When enabling, you can optionally provide initial destinations. If already enabled, use PUT to add more destinations. Destination names must be unique.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/webhooks#append-webhook-destinations",
+     "heading": "Append Webhook Destinations",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/webhooks#append-webhook-destinations",
+     "endpoint": "PUT /multi_webhook",
+     "excerpt": "Append additional destinations to the existing multi-webhook configuration. Multi-webhook must be enabled first via POST. Destination names must be unique and not conflict with existing ones. Total destinations cannot…",
+     "keywords": ["exceed", "configured", "maximum"]
+    },
+    {
+     "id": "messaging-api/api-reference/webhooks#update-a-webhook-destination",
+     "heading": "Update a Webhook Destination",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/webhooks#update-a-webhook-destination",
+     "endpoint": "PATCH /multi_webhook",
+     "excerpt": "Updates specific properties (url, headers) of an existing webhook destination identified by name. Multi-webhook must be enabled first via POST.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/webhooks#delete-a-webhook-destination",
+     "heading": "Delete a Webhook Destination",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/webhooks#delete-a-webhook-destination",
+     "endpoint": "DELETE /multi_webhook/{dest_name}",
+     "excerpt": "Deletes a specific webhook destination from the multi-webhook configuration by its name. Multi-webhook must be enabled first via POST.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/webhooks#get-customer-webhook-configuration",
+     "heading": "Get Customer Webhook Configuration",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/webhooks#get-customer-webhook-configuration",
+     "endpoint": "GET /v1/configs/webhook",
+     "excerpt": "Retrieve customer webhook configuration. More info on webhook configuration can be found in our documentation: .",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/webhooks#set-customer-webhook-configuration",
+     "heading": "Set Customer Webhook Configuration",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/webhooks#set-customer-webhook-configuration",
+     "endpoint": "POST /v1/configs/webhook",
+     "excerpt": "Configure customer webhook settings. More info on webhook configuration can be found in our documentation: .",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/webhooks#get-waba-webhook-configuration",
+     "heading": "Get WABA Webhook Configuration",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/webhooks#get-waba-webhook-configuration",
+     "endpoint": "GET /waba_webhook",
+     "excerpt": "Retrieve the current WABA-level webhook configuration including the URL, custom headers, WABA ID, and phone numbers associated with this WABA.",
+     "keywords": []
+    },
+    {
+     "id": "messaging-api/api-reference/webhooks#set-waba-webhook-configuration",
+     "heading": "Set WABA Webhook Configuration",
+     "url": "https://docs.360dialog.com/docs/messaging-api/api-reference/webhooks#set-waba-webhook-configuration",
+     "endpoint": "POST /waba_webhook",
+     "excerpt": "Configure WABA-level webhook URL and optional headers. When override_all is false, configures the webhook only for Cloud API numbers missing a phone-number-level webhook. When true, the webhook applies across all Cloud…",
+     "keywords": ["seconds"]
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/guides/send-and-receive-messages",
+   "title": "Send And Receive Messages",
+   "description": "This page describes how to quickly send and receive WhatsApp messages using the 360dialog Messaging API.",
+   "sections": [
+    {
+     "id": "guides/send-and-receive-messages",
+     "heading": "Send And Receive Messages",
+     "url": "https://docs.360dialog.com/docs/guides/send-and-receive-messages",
+     "excerpt": "This page describes how to quickly send and receive WhatsApp messages using the 360dialog Messaging API.",
+     "keywords": []
+    },
+    {
+     "id": "guides/send-and-receive-messages#prerequisites",
+     "heading": "Prerequisites",
+     "url": "https://docs.360dialog.com/docs/guides/send-and-receive-messages#prerequisites",
+     "excerpt": "Ensure the following are available: An approved WhatsApp Business Account (WABA) A registered phone number. An API Key. A HTTPS webhook endpoint. Basic knowledge of REST APIs and webhooks is recommended.",
+     "keywords": []
+    },
+    {
+     "id": "guides/send-and-receive-messages#understand-customer-service-windows",
+     "heading": "Understand Customer Service Windows",
+     "url": "https://docs.360dialog.com/docs/guides/send-and-receive-messages#understand-customer-service-windows",
+     "excerpt": "WhatsApp messaging follows a conversation-based model using customer service windows. Free-form messages can only be sent when a customer service window is open. A customer service window opens when: A WhatsApp user…",
+     "keywords": ["first", "exists", "delivered", "occur", "initiate", "sends", "message", "template"]
+    },
+    {
+     "id": "guides/send-and-receive-messages#prepare-the-api-request",
+     "heading": "Prepare The API Request",
+     "url": "https://docs.360dialog.com/docs/guides/send-and-receive-messages#prepare-the-api-request",
+     "excerpt": "All Messaging API requests use the base URL: Messages are sent using the endpoint: Full request URL:",
+     "keywords": []
+    },
+    {
+     "id": "guides/send-and-receive-messages#authorise-the-request",
+     "heading": "Authorise The Request",
+     "url": "https://docs.360dialog.com/docs/guides/send-and-receive-messages#authorise-the-request",
+     "excerpt": "Add the API Key header to every request: Requests sent without an API key will be rejected.",
+     "keywords": []
+    },
+    {
+     "id": "guides/send-and-receive-messages#send-a-message",
+     "heading": "Send a message",
+     "url": "https://docs.360dialog.com/docs/guides/send-and-receive-messages#send-a-message",
+     "excerpt": "Option A: Send A Text Message (Customer Service Window Open) When a customer service window is open, send a free-form text message using the API. A successful response returns a message ID confirming the request was…",
+     "keywords": ["template", "accepted", "initiate", "conversation", "approved", "sent", "example", "messages"]
+    },
+    {
+     "id": "guides/send-and-receive-messages#configure-a-webhook",
+     "heading": "Configure A Webhook",
+     "url": "https://docs.360dialog.com/docs/guides/send-and-receive-messages#configure-a-webhook",
+     "excerpt": "Webhooks deliver real-time events when messages are sent or received. Configure a callback URL that: Uses HTTPS. Has a valid SSL certificate. Returns HTTP status 200 OK for all incoming requests. Responds quickly (max…",
+     "keywords": ["several", "delivery", "days", "backoff", "exponential", "latency", "retries", "succeeds"]
+    },
+    {
+     "id": "guides/send-and-receive-messages#test-incoming-messages",
+     "heading": "Test Incoming Messages",
+     "url": "https://docs.360dialog.com/docs/guides/send-and-receive-messages#test-incoming-messages",
+     "excerpt": "Send a WhatsApp message from a mobile device to the business number. Observe the webhook endpoint. Confirm an incoming message payload is received. Receiving webhook events confirms messaging is fully operational.",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/guides/best-practices",
+   "title": "Before sending a message",
+   "description": "Successfully send and receive messages.",
+   "sections": [
+    {
+     "id": "guides/best-practices",
+     "heading": "Before sending a message",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices",
+     "excerpt": "Successfully send and receive messages.",
+     "keywords": []
+    },
+    {
+     "id": "guides/best-practices#getting-started",
+     "heading": "Getting started",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#getting-started",
+     "excerpt": "Message API calls are sent to the /messages endpoint regardless of message type, but the content of the JSON message body differs for each type of message (text, image, etc.). You will see how to send each message type…",
+     "keywords": ["documentation", "specific"]
+    },
+    {
+     "id": "guides/best-practices#opt-in",
+     "heading": "Opt-in",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#opt-in",
+     "excerpt": "Always ask for an active opt-in from the user. Any communication from the WhatsApp endpoint requires an active opt-in. \"Active\" means that it must be triggered by a user action, such as entering a phone number or…",
+     "keywords": ["box", "blocking", "checking", "consult", "suspension", "indicate", "users", "consent"]
+    },
+    {
+     "id": "guides/best-practices#requirements",
+     "heading": "Requirements",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#requirements",
+     "excerpt": "Opt-ins must be collected before you initiate a conversation with a customer using WhatsApp. It is your responsibility, as a business, to obtain customer opt-ins and to ensure your opt-in policy complies with all laws…",
+     "keywords": ["applicable", "designated", "communications", "comply", "obtaining", "purpose", "policies", "follow"]
+    },
+    {
+     "id": "guides/best-practices#opt-in-good-practices",
+     "heading": "Opt-in good practices",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#opt-in-good-practices",
+     "excerpt": "Users should expect the messages they receive. Set this expectation by: Obtaining an opt-in that encompasses the different categories of messages that you will send (ex: order updates, relevant offers, product…",
+     "keywords": ["clear", "receiving", "honor", "intuitive", "mitigates", "rolling", "unsolicited", "specific"]
+    },
+    {
+     "id": "guides/best-practices#user-reporting",
+     "heading": "User reporting",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#user-reporting",
+     "excerpt": "WhatsApp provides users with the ability to report or block a business number when they receive a message without prior interaction — such as in the case of notifications. If the user doesn’t recognize the sender or the…",
+     "keywords": ["opt", "consequently", "understands", "outs", "easy", "instructions", "reduce", "purpose"]
+    },
+    {
+     "id": "guides/best-practices#impact-of-user-reporting",
+     "heading": "Impact of user reporting",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#impact-of-user-reporting",
+     "excerpt": "Repeated user reports can result in a low quality rating, which leads to: Reduced messaging limits. Temporary restrictions. Permanent account suspension from the WhatsApp Business Platform. Best Practices for…",
+     "keywords": ["relevant", "notifications", "principles", "surprised", "timely", "concise", "moment", "opted"]
+    },
+    {
+     "id": "guides/best-practices#deep-universal-links",
+     "heading": "Deep & Universal Links",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#deep-universal-links",
+     "excerpt": "The following links can be used to initiate chats or perform specific WhatsApp actions.\\ Always ensure that the user has opted in before sending or triggering these links. Standard Universal Link Example This URL opens…",
+     "keywords": ["deeplink", "com", "chat", "https", "homeactivity", "landing", "ppayments", "scheme"]
+    },
+    {
+     "id": "guides/best-practices#recommendation",
+     "heading": "Recommendation",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#recommendation",
+     "excerpt": "Always use Universal Links over Deeplinks for broader device support.",
+     "keywords": []
+    },
+    {
+     "id": "guides/best-practices#contact-validation",
+     "heading": "Contact validation",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#contact-validation",
+     "excerpt": "Ensure that you only pass phone numbers consisting of digits, no leading zeros and a country prefix - use an E.164 format validation. Use a phone number validation library such as Google's phonelib or a number database…",
+     "keywords": ["version", "recipient", "wa_id", "message", "undeliverable", "formatted", "successful", "identifier"],
+     "codes": ["400", "131026"]
+    },
+    {
+     "id": "guides/best-practices#message-sending",
+     "heading": "Message sending",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#message-sending",
+     "excerpt": "Follow these rules to ensure reliable message delivery: Cut-off control: Do not send session messages if you receive a 470 response (session expired). Test setup: Always send a message to your WABA number before…",
+     "keywords": ["testing", "file", "codecs", "experienced", "preview_url", "respect", "testers", "supported"],
+     "codes": ["4096"]
+    },
+    {
+     "id": "guides/best-practices#messages-with-media",
+     "heading": "Messages with Media",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#messages-with-media",
+     "excerpt": "When sending media messages: Prefer using media_id (upload once and reuse). For recurring links, upload media via the /media endpoint to avoid redundant downloads and storage bloat. For private media, configure a…",
+     "keywords": ["wa_id", "able", "trusted", "contact", "outlined", "invite", "ios", "providers"]
+    },
+    {
+     "id": "guides/best-practices#error-handling-quality-limits",
+     "heading": "Error Handling & Quality Limits",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#error-handling-quality-limits",
+     "excerpt": "Implement handling for: Common API errors (see FAQ) Quality restrictions: Numbers that reach a poor quality threshold may be switched to Restricted status for 24 hours. To prevent this, warm up new numbers gradually by…",
+     "keywords": ["readability", "formatting", "limited", "first", "sending", "template", "number", "messages"]
+    },
+    {
+     "id": "guides/best-practices#latency-issues",
+     "heading": "Latency Issues",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#latency-issues",
+     "excerpt": "It’s important to note that message latency can occur due to factors outside of the WhatsApp Business Platform’s control.\\ Delays are typically related to the user’s device performance, network quality, or WhatsApp…",
+     "keywords": ["app", "consumer", "ram", "slow", "cache", "connection", "delayed", "airplane"]
+    },
+    {
+     "id": "guides/best-practices#callback-handling",
+     "heading": "Callback handling",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#callback-handling",
+     "excerpt": "Callbacks must always be processed asynchronously to ensure reliability and prevent timeouts.\\ The recommended flow is: Acknowledge first → Process later Best Practices. Do not process incoming messages or notifications…",
+     "keywords": ["certificates", "dns", "certificate", "ssl", "chain", "labs", "resolvable", "tls"]
+    },
+    {
+     "id": "guides/best-practices#chatbot-integrations",
+     "heading": "Chatbot integrations",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#chatbot-integrations",
+     "excerpt": "During the setup or testing phase, it’s recommended to configure a default fallback message to inform users that the chatbot is not yet fully operational. Example default message: “Thank you for contacting us. Please…",
+     "keywords": ["officially", "patience", "yyyy", "plan", "start", "service"]
+    },
+    {
+     "id": "guides/best-practices#chatbot-quality-review-checklist",
+     "heading": "Chatbot Quality Review Checklist",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#chatbot-quality-review-checklist",
+     "excerpt": "Before launching your chatbot, review the following areas to ensure quality, consistency, and brand alignment. Branding. Brand consistency: Does the chatbot visually and linguistically align with the company’s identity?…",
+     "keywords": ["tone", "journey", "knowledge", "regularly", "human", "goal", "user", "purpose"]
+    },
+    {
+     "id": "guides/best-practices#policy-requirement",
+     "heading": "Policy requirement:",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#policy-requirement",
+     "excerpt": "WhatsApp requires a human escalation path whenever automation (chatbot) is used and the issue cannot be resolved automatically. Valid escalation paths include: Handoff to a human agent within the same chat thread.…",
+     "keywords": ["offering", "support", "prompting", "physical", "providing", "visit", "store", "web"]
+    },
+    {
+     "id": "guides/best-practices#other-resources",
+     "heading": "Other resources",
+     "url": "https://docs.360dialog.com/docs/guides/best-practices#other-resources",
+     "excerpt": "Read the official FAQ.",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "url": "https://docs.360dialog.com/docs/support/api-error-message-list",
+   "title": "Error Code Reference",
+   "description": "This page provides API error codes along with possible steps for resolution.",
+   "sections": [
+    {
+     "id": "support/api-error-message-list",
+     "heading": "Error Code Reference",
+     "url": "https://docs.360dialog.com/docs/support/api-error-message-list",
+     "excerpt": "This page provides API error codes along with possible steps for resolution.",
+     "keywords": []
+    },
+    {
+     "id": "support/api-error-message-list#id-360dialog-messaging-errors",
+     "heading": "360Dialog Messaging Errors",
+     "url": "https://docs.360dialog.com/docs/support/api-error-message-list#id-360dialog-messaging-errors",
+     "excerpt": "Code Description / Developer message Possible Solution 400 Your WhatsApp for Business API has been disabled API access has been displabled. There are multiple possible reasons for this. Contact support. 400 You have…",
+     "keywords": ["various", "key", "error", "integration", "endpoint", "check", "rate", "exceeding"],
+     "codes": ["401", "403", "500", "502"]
+    },
+    {
+     "id": "support/api-error-message-list#id-360dialog-partner-api-errors",
+     "heading": "360Dialog Partner API Errors",
+     "url": "https://docs.360dialog.com/docs/support/api-error-message-list#id-360dialog-partner-api-errors",
+     "excerpt": "Code Description / Developer message Possible Solution 403 Permission denied for partner x Verify the Auth token header is valid Confirm the user has the necessary permissions to access this Partner Hub. If the issue…",
+     "keywords": ["persists", "contact", "support"]
+    },
+    {
+     "id": "support/api-error-message-list#meta-cloud-api-integrity-errors",
+     "heading": "Meta Cloud API Integrity Errors",
+     "url": "https://docs.360dialog.com/docs/support/api-error-message-list#meta-cloud-api-integrity-errors",
+     "excerpt": "The following errors are returned with a 403 - Forbidden HTTP Status Code. Meta Error Code Description Possible Solutions HTTP Status Code 368 - Temporarily blocked for policies violations The WhatsApp Business Account…",
+     "keywords": ["countries", "country", "messaging", "restricted", "policy", "cross", "unlocked", "brazil"],
+     "codes": ["130497", "131031"]
+    },
+    {
+     "id": "support/api-error-message-list#other-meta-messaging-errors",
+     "heading": "Other Meta Messaging Errors",
+     "url": "https://docs.360dialog.com/docs/support/api-error-message-list#other-meta-messaging-errors",
+     "excerpt": "Meta Error Code Description Possible Solutions 1 - API Unknown Invalid request or possible server error. Check the WhatsApp Business Platform Status page to see API status information. If there are no server outages…",
+     "keywords": ["template", "message", "limit", "due", "parameter", "media", "number", "send"],
+     "codes": ["555", "130429", "130472", "131000", "131005", "131008", "131016", "131021", "131026", "131037", "131042", "131047", "131048", "131049", "131050", "131051", "131052", "131053", "131056", "131057", "131064", "131070", "132000", "132001", "132005", "132007", "132012", "135000", "139000"]
+    },
+    {
+     "id": "support/api-error-message-list#meta-number-registration-errors",
+     "heading": "Meta Number Registration Errors",
+     "url": "https://docs.360dialog.com/docs/support/api-error-message-list#meta-number-registration-errors",
+     "excerpt": "Code Description Possible Solution HTTP Status Code 1005 - Timeout Registration timeout Wait until the timeout phase has lapsed and try again. 403 - Forbidden 1005 - Unknown error: biz_link_info_invalid_payload The…",
+     "keywords": ["reinstall", "whatsapp", "app", "deleted", "fully", "allow", "delete", "business"]
+    },
+    {
+     "id": "support/api-error-message-list#meta-embedded-signup-es-errors",
+     "heading": "Meta Embedded Signup (ES) Errors",
+     "url": "https://docs.360dialog.com/docs/support/api-error-message-list#meta-embedded-signup-es-errors",
+     "excerpt": "Error Message Description Possible Solution Screenshot 360Dialog cannot onboard customers at this time There is an issue with the partner's Tech Provider solution. The solution may not be live, or could be pending…",
+     "keywords": ["disconnect", "account", "app", "business", "onboarding", "whatsapp", "number", "phone"],
+     "codes": ["2655035", "3441003"]
+    }
+   ]
+  }
+ ]
+}

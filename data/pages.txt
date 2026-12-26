@@ -1,0 +1,59 @@
+# Pages of https://docs.360dialog.com/docs that scripts/build_index.py indexes.
+# One path for each line. The full page list is at https://docs.360dialog.com/docs/llms.txt
+
+# Get started
+get-started/overview
+get-started/about
+get-started/sandbox
+get-started/mcp
+get-started/pricing
+
+# Channels: accounts, numbers and onboarding
+hub/getting-started
+hub/channels
+hub/embedded-signup
+hub/api-key
+hub/webhook-url
+hub/template-management-ui
+resources/phone-numbers
+resources/phone-numbers/display-names
+resources/phone-numbers/quality-rating
+resources/wabas
+resources/wabas/messaging-limits
+resources/wabas/waba-status
+resources/meta-business-verification
+
+# Templates
+resources/templates
+resources/templates/template-elements
+resources/templates/sending-template-messages
+resources/templates/template-analytics
+resources/templates/coupon-code-templates
+resources/templates/limited-time-offer-templates
+resources/marketing-messages
+resources/utility-messages
+resources/authentication-messages
+resources/authentication-messages/copy-code-authentication-templates
+
+# Messaging
+messaging/overview
+messaging/overview/opt-in
+messaging/message-types
+messaging/message-types/text
+messaging/message-types/interactive
+messaging/webhook
+messaging/webhook/webhook-reference
+messaging/media
+messaging/health-status
+messaging/flows
+
+# Messaging API reference
+messaging-api/api-reference
+messaging-api/api-reference/templates
+messaging-api/api-reference/messages
+messaging-api/api-reference/webhooks
+
+# Guides and support
+guides/send-and-receive-messages
+guides/best-practices
+support/api-error-message-list
